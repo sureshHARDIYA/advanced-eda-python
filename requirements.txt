@@ -1,0 +1,10 @@
+# Pinned to the exact versions the book's figures and listings were built with.
+# See "Resolved environment" in the README. Loosely-ranged deps live in
+# pyproject.toml; this file reproduces the book byte-for-byte.
+#
+# Built and tested on Python 3.14.6.
+pandas==3.0.5
+numpy==2.5.1
+
+# Only needed to regenerate the book's figures (`figures/`).
+matplotlib==3.11.1

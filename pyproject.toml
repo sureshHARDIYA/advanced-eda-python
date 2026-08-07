@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seaops"
+version = "0.1.0"
+description = "Deterministic, defect-switchable EDA dataset generator — companion code for the book Trust No Column."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Suresh Kumar Mukhiya", email = "suresh.mukhiya@leroyseafood.com" }]
+keywords = ["eda", "data-quality", "pandas", "teaching-dataset", "synthetic-data"]
+dependencies = [
+    "pandas>=3.0",
+    "numpy>=2.0",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.9"]
+
+[project.urls]
+Homepage = "https://github.com/sureshHARDIYA/advanced-eda-python"
+Book = "https://github.com/sureshHARDIYA/Advanced-EDA---Book"
+
+[tool.setuptools]
+packages = ["seaops"]

@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package
+        run: pip install -e .
+
+      - name: Smoke-test the generator
+        run: python seaops/generate.py
+
+      - name: Verify determinism and the sentinel finding
+        run: |
+          python - <<'PY'
+          from seaops import generate, DEFECTS
+
+          # Determinism: same seed -> identical tables.
+          a = generate()
+          b = generate()
+          for k in a:
+              assert a[k].equals(b[k]), f"non-deterministic table: {k}"
+
+          # Every documented flag round-trips through generate().
+          off = generate(defects={d: False for d in DEFECTS})
+          assert set(off) == {"sites", "pens", "readings", "feed_events"}
+
+          # The headline finding: the sentinel defect corrupts the mean.
+          def temp_mean(t):
+              r = t["readings"]
+              return r.loc[r["sensor"] == "temperature", "value"].mean()
+
+          assert temp_mean(a) < temp_mean(off), "sentinels should drag the mean down"
+          print("OK: deterministic, all flags valid, sentinel finding reproduces")
+          PY
