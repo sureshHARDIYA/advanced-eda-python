@@ -1,0 +1,18 @@
+# Extracted from appendices/eda-cheatsheets.tex:238-253
+# Label: lst:app-cheat-correlation-code
+# Caption: Correlation screen with pair counts
+
+numeric = df.select_dtypes("number")
+corr = numeric.corr(method="spearman", min_periods=200)
+n_pairs = numeric.notna().astype(int).T @ numeric.notna().astype(int)
+
+screen = (
+    corr.where(~pd.eye(len(corr), dtype=bool))
+        .stack()
+        .rename("spearman")
+        .to_frame()
+        .join(n_pairs.stack().rename("n"))
+        .query("n >= 200")
+        .assign(abs_r=lambda d: d["spearman"].abs())
+        .sort_values("abs_r", ascending=False)
+)

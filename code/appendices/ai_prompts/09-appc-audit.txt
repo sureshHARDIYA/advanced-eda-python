@@ -1,0 +1,16 @@
+# Extracted from appendices/ai-prompts.tex:183-196
+# Label: lst:appC-audit
+# Caption: Auditing your own agent setup
+
+Audit this repository's agent configuration. Report only.
+
+1. AGENTS.md: classify each line FACT, RULE, or ASPIRATION. Report
+   the aspiration count: those consume context and change nothing.
+2. For each FACT, does anything enforce it? Unenforced facts rot.
+3. List undated claims. A claim with no date cannot be aged.
+4. Commands and skills: which fail to state what to REFUSE?
+5. Is there a query wrapper with a row cap? Does it RAISE on
+   truncation or silently return capped results?
+6. findings/: how many entries, and how many carry a runnable query?
+
+Do not fix anything. Do not add rules.

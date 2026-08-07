@@ -1,0 +1,27 @@
+# Extracted from chapters/3/chapter3.tex:133-157
+# Label: lst:ch3-project-layout-ai-assisted-eda
+# Caption: Project layout for AI-assisted EDA
+
+seaops-eda/
+  AGENTS.md              # operating rules for assistants (see below)
+  README.md              # human orientation, 1 page, no aspiration
+  data/
+    raw/                 # immutable, never edited, never committed
+    interim/             # generated, reproducible, gitignored
+    processed/           # analysis-ready outputs, versioned by hash
+  contracts/
+    readings.yaml        # schema + semantics + known defects
+    feed_events.yaml
+  notebooks/
+    01-intake.ipynb      # numbered, one question each
+  src/
+    seaops/
+      profile.py         # reusable checks from Chapter 1
+      contracts.py       # contract loading and enforcement
+  tests/
+    test_contracts.py    # the checks that must never silently break
+  findings/
+    2026-03-grain.md     # one file per finding, dated, with evidence
+  .claude/
+    commands/            # repeatable task definitions
+    skills/              # packaged procedures
