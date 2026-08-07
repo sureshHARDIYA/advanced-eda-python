@@ -21,3 +21,6 @@ figures/out/
 .DS_Store
 .idea/
 .vscode/
+
+# Local agent tooling scratch state
+.claude-flow/
