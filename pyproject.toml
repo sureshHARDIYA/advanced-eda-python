@@ -18,6 +18,13 @@ dependencies = [
 
 [project.optional-dependencies]
 figures = ["matplotlib>=3.9"]
+ai = ["pydantic>=2"]                       # schema-aware verification gate
+duckdb = ["duckdb>=1.0", "pyarrow>=15"]    # zero-copy Parquet intake + parquet export
+dev = ["pytest>=8"]
+all = ["matplotlib>=3.9", "pydantic>=2", "duckdb>=1.0", "pyarrow>=15", "pytest>=8"]
+
+[project.scripts]
+seaops-cli = "seaops.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/sureshHARDIYA/advanced-eda-python"

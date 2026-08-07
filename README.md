@@ -82,6 +82,74 @@ one_off    = generate(defects={"units_drift": False})     # study one defect
 byte-identical tables, so every figure and listing in the book reproduces
 exactly. Change the seed for a fresh draw of the same distributions.
 
+## Toggle defects from the command line
+
+Installing the package also installs `seaops-cli`, so you can watch a defect
+move a metric without writing a line of Python:
+
+```bash
+seaops-cli summary                        # all defects on (the default)
+seaops-cli summary --disable sentinels    # turn one off and compare
+seaops-cli summary --all-off --enable outage   # study one defect in isolation
+seaops-cli export data/raw --format parquet     # materialise the four tables
+```
+
+The headline contrast, straight from the terminal:
+
+```text
+$ seaops-cli summary
+  sentinel readings (value == -9999):   0.354%
+  mean temperature (all rows):          -25.54 °C     <- the mean lies
+  median temperature (all rows):          8.05 °C     <- the median holds
+
+$ seaops-cli summary --disable sentinels
+  sentinel readings (value == -9999):   0.000%
+  mean temperature (all rows):            8.20 °C
+  median temperature (all rows):          8.07 °C
+```
+
+## A schema-aware verification gate (not just prose)
+
+An LLM in an EDA loop should return **structured, validated findings**, not a
+paragraph. `seaops.verify` defines that structure with Pydantic and ships a
+deterministic, rule-based checker that fills it in with **no model call** — so it
+runs in CI and doubles as the ground-truth test for any AI version you bolt on.
+
+```python
+from seaops import generate
+from seaops.verify import verify_all
+
+for name, report in verify_all(generate()).items():
+    print(name, "->", [a.anomaly_type for a in report.anomalies])
+# readings    -> ['sentinel_value', 'grain_collision']
+# feed_events -> ['unit_drift']
+```
+
+`EDAVerificationReport` / `ColumnAnomaly` are plain Pydantic models — pass them
+as the `response_model` of an LLM call to force the model into the same validated
+shape, then diff its answer against the rule-based one. Needs `pip install -e ".[ai]"`.
+
+## Zero-copy intake with DuckDB
+
+Don't load millions of rows into pandas just to compute per-segment rates.
+`examples/duckdb_intake.py` scans Parquet directly and materialises only the
+bounded summary:
+
+```bash
+pip install -e ".[duckdb]"
+python examples/duckdb_intake.py     # finds NO-NO as the sentinel hot-spot
+```
+
+## Tests
+
+```bash
+pip install -e ".[all]" && pytest
+```
+
+The suite is the book's data contracts as executable checks: determinism, the
+sentinel-moves-the-mean finding, a clean baseline with zero anomalies, and the
+gate catching every injected defect.
+
 ## What you get back
 
 `generate()` returns a `dict[str, pandas.DataFrame]` with four tables:

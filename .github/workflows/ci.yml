@@ -20,32 +20,20 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
 
-      - name: Install package
-        run: pip install -e .
+      - name: Install package (all extras)
+        run: pip install -e ".[all]"
 
       - name: Smoke-test the generator
         run: python seaops/generate.py
 
-      - name: Verify determinism and the sentinel finding
-        run: |
-          python - <<'PY'
-          from seaops import generate, DEFECTS
+      - name: Smoke-test the CLI
+        run: seaops-cli summary --disable sentinels
 
-          # Determinism: same seed -> identical tables.
-          a = generate()
-          b = generate()
-          for k in a:
-              assert a[k].equals(b[k]), f"non-deterministic table: {k}"
+      - name: Smoke-test the verification gate
+        run: python -m seaops.verify
 
-          # Every documented flag round-trips through generate().
-          off = generate(defects={d: False for d in DEFECTS})
-          assert set(off) == {"sites", "pens", "readings", "feed_events"}
+      - name: Smoke-test the DuckDB intake
+        run: python examples/duckdb_intake.py
 
-          # The headline finding: the sentinel defect corrupts the mean.
-          def temp_mean(t):
-              r = t["readings"]
-              return r.loc[r["sensor"] == "temperature", "value"].mean()
-
-          assert temp_mean(a) < temp_mean(off), "sentinels should drag the mean down"
-          print("OK: deterministic, all flags valid, sentinel finding reproduces")
-          PY
+      - name: Run the data-contract tests
+        run: pytest -q

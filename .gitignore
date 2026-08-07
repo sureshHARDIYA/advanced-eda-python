@@ -24,3 +24,6 @@ figures/out/
 
 # Local agent tooling scratch state
 .claude-flow/
+
+# pytest
+.pytest_cache/
