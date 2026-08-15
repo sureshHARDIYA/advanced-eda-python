@@ -1,10 +1,38 @@
-# Pinned to the exact versions the book's figures and listings were built with.
-# See "Resolved environment" in the README. Loosely-ranged deps live in
-# pyproject.toml; this file reproduces the book byte-for-byte.
+# Pinned to the exact versions every listing and figure in the book was
+# verified against. See "The Pinned Environment" in Appendix A.
 #
 # Built and tested on Python 3.14.6.
+#
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt && pip install -e .
+#
+# The pins matter more than usual here. The book teaches pandas 3.0 semantics
+# directly: Copy-on-Write, PyArrow-backed strings by default, and the
+# groupby.apply grouping-column change. On pandas 2.x several listings produce
+# different output from the one printed next to them.
+
+# --- core: needed by every chapter ---------------------------------------
 pandas==3.0.5
 numpy==2.5.1
+pyarrow==25.0.1          # pandas 3.0 expects it; Parquet I/O throughout
 
-# Only needed to regenerate the book's figures (`figures/`).
+# --- figures (Chapters 6-11) ---------------------------------------------
 matplotlib==3.11.1
+seaborn==0.13.2
+
+# --- statistics (Chapters 11, 12) ----------------------------------------
+scipy==1.18.0
+statsmodels==0.14.6
+
+# --- modelling and features (Chapters 13, 14) ----------------------------
+scikit-learn==1.9.0
+
+# --- contracts and validation (Chapters 4, 20) ---------------------------
+pandera==0.32.1
+
+# --- scale (Chapter 16) --------------------------------------------------
+duckdb==1.5.5
+polars==1.43.2
+
+# --- development ---------------------------------------------------------
+pytest==9.1.1

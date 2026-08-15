@@ -10,7 +10,7 @@ import pandas as pd
 from seaops import DEFECTS, generate
 from seaops.verify import verify, verify_all
 
-TABLES = {"sites", "pens", "readings", "feed_events"}
+TABLES = {"sites", "pens", "readings", "feed_events", "growth"}
 
 
 def test_generate_returns_all_tables():

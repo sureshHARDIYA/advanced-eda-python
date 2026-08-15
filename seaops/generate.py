@@ -141,9 +141,18 @@ def generate(seed: int = SEED, defects: dict | None = None,
     # ---- feed events ------------------------------------------------------
     days = pd.date_range(START, END, freq="D", tz="UTC")
     feed_rows = []
+    # Automated feeders were rolled out pen by pen, heavily favouring the
+    # newest sites -- 85% of pens there against 15% elsewhere. The imbalance
+    # is what confounds the pilot comparison in Chapter 19; the overlap is
+    # what makes conditioning on site age possible at all. A rollout with no
+    # overlap could not be adjusted for, only abandoned.
+    auto_by_pen = {}
     for _, pen in pens.iterrows():
         site_new = bool(sites.loc[sites.site_id == pen.site_id, "is_new"].iloc[0])
-        automated = site_new          # pilot ran at the newest sites (Ch16)
+        auto_by_pen[pen.pen_id] = bool(rng.random() < (0.85 if site_new else 0.15))
+
+    for _, pen in pens.iterrows():
+        automated = auto_by_pen[pen.pen_id]
         base_kg = 42.0 + rng.normal(0, 3)
         season = 1 + 0.25 * np.sin(2 * np.pi * (days.dayofyear - 110) / 365.25)
         qty = base_kg * season * rng.lognormal(0, 0.12, len(days))
@@ -164,13 +173,58 @@ def generate(seed: int = SEED, defects: dict | None = None,
     feed["qty"] = feed["qty_kg"]
     feed["unit"] = "kg"
     if flags["units_drift"]:
+        # The documented cutover is 2025-02-14. It is not the whole story:
+        # the pilot (automated) sites were given the new tablet build first,
+        # so they switched to kilograms five months earlier. An analyst who
+        # trusts the documented single date -- rather than reading the `unit`
+        # column -- mis-scales exactly the pilot rows, which is how the vendor
+        # arrived at an efficiency gain that does not survive Chapter 19.
         cutover = pd.Timestamp("2025-02-14", tz="UTC")
-        pre = feed["ts_utc"] < cutover
+        early = pd.Timestamp("2024-12-15", tz="UTC")
+        site_cutover = np.where(feed["automated_feeding"], early, cutover)
+        pre = feed["ts_utc"] < pd.DatetimeIndex(site_cutover)
         feed.loc[pre, "qty"] = feed.loc[pre, "qty_kg"] * 1000.0
         feed.loc[pre, "unit"] = "g"
 
+    if flags["dst_ambiguity"]:
+        # Tablets stamp local wall-clock time with no offset. Twice a year the
+        # same hour occurs twice, and `ts_local` alone cannot say which.
+        # `seaops.clean.to_utc` is the documented way back.
+        tz_by_site = sites.set_index("site_id")["tz"]
+        feed["tz"] = feed["site_id"].map(tz_by_site)
+        feed["ts_local"] = (feed["ts_utc"].dt.tz_convert("Europe/Oslo")
+                                          .dt.tz_localize(None))
+
+    # ---- growth ------------------------------------------------------------
+    # Daily biomass increment per pen. Feed conversion ratio (FCR) is
+    # feed_kg / growth_kg, and lower is better. Two things move it:
+    #   * automated feeding, which genuinely helps, but only by ~2%;
+    #   * site age, which helps far more, because the newer sites were built
+    #     with better aeration and stocked with better smolt.
+    # The pilot ran at the newest sites, so the two are confounded. That
+    # confounding is the entire point of Chapter 19.
+    site_age_years = (
+        (START - sites.set_index("site_id")["commissioned_at"]
+         .dt.tz_localize("UTC")).dt.days / 365.25
+    )
+    growth_rows = []
+    for _, pen in pens.iterrows():
+        automated = auto_by_pen[pen.pen_id]
+        age = float(site_age_years[pen.site_id])
+        # Baseline FCR worsens with site age; automation shaves ~2% off it.
+        base_fcr = 1.14 + 0.008 * age
+        fcr = base_fcr * (0.98 if automated else 1.0)
+        pen_feed = feed.loc[feed["pen_id"] == pen.pen_id, "qty_kg"].to_numpy()
+        growth = pen_feed / fcr * rng.lognormal(0, 0.05, len(pen_feed))
+        growth_rows.append(pd.DataFrame({
+            "pen_id": pen.pen_id, "site_id": pen.site_id,
+            "ts_utc": days, "growth_kg": growth,
+            "biomass_kg": growth.cumsum() + 1200.0,
+        }))
+    growth = pd.concat(growth_rows, ignore_index=True)
+
     return {"sites": sites, "pens": pens, "readings": readings,
-            "feed_events": feed}
+            "feed_events": feed, "growth": growth}
 
 
 if __name__ == "__main__":
