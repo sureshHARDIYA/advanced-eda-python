@@ -1,8 +1,0 @@
-# Extracted from chapters/2/chapter2.tex:245-250
-# Label: lst:ch2-immutable-raw-extracts-named-by
-# Caption: Immutable raw extracts, named by date and content
-
-data/raw/
-  readings_2026-03-01_a3f21c9e.parquet
-  readings_2026-04-01_77b0d412.parquet   # same query, different bytes
-  feed_events_2026-03-01_9c1e5aa0.parquet

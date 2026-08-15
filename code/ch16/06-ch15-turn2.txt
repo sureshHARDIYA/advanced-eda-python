@@ -1,8 +1,0 @@
-# Extracted from chapters/16/chapter16.tex:372-377
-# Label: lst:ch15-turn2
-# Caption: Turn 2: enumerate before testing
-
-Before running anything, list every explanation for a one-month drop
-in median oxygen at a single site. For each, state the query that
-would support it and the query that would rule it out. Include
-explanations that are artefacts rather than real changes.

@@ -1,0 +1,4 @@
+Before running anything, list every explanation for a one-month drop
+in median oxygen at a single site. For each, state the query that
+would support it and the query that would rule it out. Include
+explanations that are artefacts rather than real changes.

@@ -1,2052 +1,1745 @@
 [
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "429-444",
     "label": "lst:ch1-intake-shape-types-memory-before",
     "caption": "Intake: shape, types, and memory before anything else",
-    "style": "",
-    "path": "code/ch01/01-ch1-intake-shape-types-memory-before.py"
+    "file": "code/ch01/01_ch1-intake-shape-types-memory-before.py",
+    "source": "chapters/1/chapter1.tex:438-453",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "469-486",
     "label": "lst:ch1-stratified-peek-earliest-latest-random",
     "caption": "A stratified peek: earliest, latest, and random rows",
-    "style": "",
-    "path": "code/ch01/02-ch1-stratified-peek-earliest-latest-random.py"
+    "file": "code/ch01/02_ch1-stratified-peek-earliest-latest-random.py",
+    "source": "chapters/1/chapter1.tex:478-495",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "522-535",
     "label": "lst:ch1-testing-grain-hypothesis-rather-than",
     "caption": "Testing a grain hypothesis rather than assuming it",
-    "style": "",
-    "path": "code/ch01/03-ch1-testing-grain-hypothesis-rather-than.py"
+    "file": "code/ch01/03_ch1-testing-grain-hypothesis-rather-than.py",
+    "source": "chapters/1/chapter1.tex:534-547",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "550-560",
     "label": "lst:ch1-distinguishing-redelivery-from-genuine-collisions",
     "caption": "Distinguishing redelivery from genuine collisions",
-    "style": "",
-    "path": "code/ch01/04-ch1-distinguishing-redelivery-from-genuine-collisions.py"
+    "file": "code/ch01/04_ch1-distinguishing-redelivery-from-genuine-collisions.py",
+    "source": "chapters/1/chapter1.tex:562-572",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "618-630",
     "label": "lst:ch1-detecting-identifier-reuse-through-attribute",
     "caption": "Detecting identifier reuse through attribute discontinuity",
-    "style": "",
-    "path": "code/ch01/05-ch1-detecting-identifier-reuse-through-attribute.py"
+    "file": "code/ch01/05_ch1-detecting-identifier-reuse-through-attribute.py",
+    "source": "chapters/1/chapter1.tex:630-642",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "686-707",
     "label": "lst:ch1-encoding-scale-as-types-so",
     "caption": "Encoding scale as types so the computer enforces it",
-    "style": "",
-    "path": "code/ch01/06-ch1-encoding-scale-as-types-so.py"
+    "file": "code/ch01/06_ch1-encoding-scale-as-types-so.py",
+    "source": "chapters/1/chapter1.tex:698-719",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "723-754",
     "label": "lst:ch1-compact-column-profile-focused-decisions",
     "caption": "A compact column profile focused on decisions",
-    "style": "",
-    "path": "code/ch01/07-ch1-compact-column-profile-focused-decisions.py"
+    "file": "code/ch01/07_ch1-compact-column-profile-focused-decisions.py",
+    "source": "chapters/1/chapter1.tex:735-766",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "801-813",
     "label": "lst:ch1-missingness-by-segment-where-signal",
     "caption": "Missingness by segment, where the signal usually is",
-    "style": "",
-    "path": "code/ch01/08-ch1-missingness-by-segment-where-signal.py"
+    "file": "code/ch01/08_ch1-missingness-by-segment-where-signal.py",
+    "source": "chapters/1/chapter1.tex:813-825",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "865-876",
     "label": "lst:ch1-chained-assignment-silently-useless-before",
     "caption": "Chained assignment: silently useless before, an error now",
-    "style": "",
-    "path": "code/ch01/09-ch1-chained-assignment-silently-useless-before.py"
+    "file": "code/ch01/09_ch1-chained-assignment-silently-useless-before.py",
+    "source": "chapters/1/chapter1.tex:877-888",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "918-922",
     "label": "lst:ch1-walk-generate",
     "caption": "Step 1: generate the dataset",
-    "style": "plaincode",
-    "path": "code/ch01/10-ch1-walk-generate.sh"
+    "file": "code/ch01/10_ch1-walk-generate.sh",
+    "source": "chapters/1/chapter1.tex:931-935",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "940-944",
     "label": "lst:ch1-walk-grain",
     "caption": "Step 3: test the hypothesised grain",
-    "style": "",
-    "path": "code/ch01/11-ch1-walk-grain.py"
+    "file": "code/ch01/11_ch1-walk-grain.py",
+    "source": "chapters/1/chapter1.tex:953-957",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "961-965",
     "label": "lst:ch1-walk-collision",
     "caption": "Step 5: inspect a colliding key",
-    "style": "",
-    "path": "code/ch01/12-ch1-walk-collision.py"
+    "file": "code/ch01/12_ch1-walk-collision.py",
+    "source": "chapters/1/chapter1.tex:975-979",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch01",
-    "chapter": 1,
-    "source": "chapters/1/chapter1.tex",
-    "source_lines": "999-1013",
     "label": "lst:ch1-intake-command",
     "caption": "A command for the intake pass",
-    "style": "plaincode",
-    "path": "code/ch01/13-ch1-intake-command.md"
+    "file": "code/ch01/13_ch1-intake-command.md",
+    "source": "chapters/1/chapter1.tex:1018-1032",
+    "chapter": "Chapter 1"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "151-163",
     "label": "lst:ch2-creating-pinned-environment-uv",
     "caption": "Creating a pinned environment with uv",
-    "style": "plaincode",
-    "path": "code/ch02/01-ch2-creating-pinned-environment-uv.md"
+    "file": "code/ch02/01_ch2-creating-pinned-environment-uv.sh",
+    "source": "chapters/2/chapter2.tex:156-168",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "174-179",
     "label": "lst:ch2-restoring-exact-environment-elsewhere",
     "caption": "Restoring the exact environment elsewhere",
-    "style": "plaincode",
-    "path": "code/ch02/02-ch2-restoring-exact-environment-elsewhere.md"
+    "file": "code/ch02/02_ch2-restoring-exact-environment-elsewhere.sh",
+    "source": "chapters/2/chapter2.tex:179-184",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "189-225",
     "label": "lst:ch2-provenance-stamp-every-artefact-you",
     "caption": "A provenance stamp for every artefact you produce",
-    "style": "",
-    "path": "code/ch02/03-ch2-provenance-stamp-every-artefact-you.py"
+    "file": "code/ch02/03_ch2-provenance-stamp-every-artefact-you.py",
+    "source": "chapters/2/chapter2.tex:194-230",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "245-250",
     "label": "lst:ch2-immutable-raw-extracts-named-by",
     "caption": "Immutable raw extracts, named by date and content",
-    "style": "plaincode",
-    "path": "code/ch02/04-ch2-immutable-raw-extracts-named-by.txt"
+    "file": "code/ch02/04_ch2-immutable-raw-extracts-named-by.txt",
+    "source": "chapters/2/chapter2.tex:254-259",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "258-282",
     "label": "lst:ch2-manifest-makes-extract-drift-visible",
     "caption": "A manifest that makes extract drift visible",
-    "style": "",
-    "path": "code/ch02/05-ch2-manifest-makes-extract-drift-visible.py"
+    "file": "code/ch02/05_ch2-manifest-makes-extract-drift-visible.py",
+    "source": "chapters/2/chapter2.tex:267-291",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "314-332",
     "label": "lst:ch2-notebook-preamble-pins-fourth-input",
     "caption": "A notebook preamble that pins the fourth input",
-    "style": "",
-    "path": "code/ch02/06-ch2-notebook-preamble-pins-fourth-input.py"
+    "file": "code/ch02/06_ch2-notebook-preamble-pins-fourth-input.py",
+    "source": "chapters/2/chapter2.tex:323-341",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "343-347",
     "label": "lst:ch2-pairing-notebooks-reviewable-text",
     "caption": "Pairing notebooks with reviewable text",
-    "style": "plaincode",
-    "path": "code/ch02/07-ch2-pairing-notebooks-reviewable-text.sh"
+    "file": "code/ch02/07_ch2-pairing-notebooks-reviewable-text.sh",
+    "source": "chapters/2/chapter2.tex:352-356",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "409-424",
     "label": "lst:ch2-cutting-memory-by-encoding-what",
     "caption": "Cutting memory by encoding what the data actually is",
-    "style": "",
-    "path": "code/ch02/08-ch2-cutting-memory-by-encoding-what.py"
+    "file": "code/ch02/08_ch2-cutting-memory-by-encoding-what.py",
+    "source": "chapters/2/chapter2.tex:418-433",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "444-460",
     "label": "lst:ch2-makefile-encodes-workflow",
     "caption": "A Makefile that encodes the workflow",
-    "style": "plaincode",
-    "path": "code/ch02/09-ch2-makefile-encodes-workflow.txt"
+    "file": "code/ch02/09_ch2-makefile-encodes-workflow.mk",
+    "source": "chapters/2/chapter2.tex:453-469",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch02",
-    "chapter": 2,
-    "source": "chapters/2/chapter2.tex",
-    "source_lines": "480-496",
     "label": "lst:ch2-command-auditing-reproducibility",
     "caption": "A command for auditing reproducibility",
-    "style": "plaincode",
-    "path": "code/ch02/10-ch2-command-auditing-reproducibility.md"
+    "file": "code/ch02/10_ch2-command-auditing-reproducibility.md",
+    "source": "chapters/2/chapter2.tex:494-510",
+    "chapter": "Chapter 2"
   },
   {
-    "group": "ch03",
-    "chapter": 3,
-    "source": "chapters/3/chapter3.tex",
-    "source_lines": "133-157",
     "label": "lst:ch3-project-layout-ai-assisted-eda",
     "caption": "Project layout for AI-assisted EDA",
-    "style": "plaincode",
-    "path": "code/ch03/01-ch3-project-layout-ai-assisted-eda.txt"
+    "file": "code/ch03/01_ch3-project-layout-ai-assisted-eda.txt",
+    "source": "chapters/3/chapter3.tex:135-159",
+    "chapter": "Chapter 3"
   },
   {
-    "group": "ch03",
-    "chapter": 3,
-    "source": "chapters/3/chapter3.tex",
-    "source_lines": "202-231",
     "label": "lst:ch3-agents-md-earns-context-budget",
     "caption": "An AGENTS.md that earns its context budget",
-    "style": "plaincode",
-    "path": "code/ch03/02-ch3-agents-md-earns-context-budget.md"
+    "file": "code/ch03/02_ch3-agents-md-earns-context-budget.md",
+    "source": "chapters/3/chapter3.tex:208-237",
+    "chapter": "Chapter 3"
   },
   {
-    "group": "ch03",
-    "chapter": 3,
-    "source": "chapters/3/chapter3.tex",
-    "source_lines": "266-284",
     "label": "lst:ch3-command-chapter-1-intake-pass",
     "caption": "A command for the Chapter 1 intake pass",
-    "style": "plaincode",
-    "path": "code/ch03/03-ch3-command-chapter-1-intake-pass.md"
+    "file": "code/ch03/03_ch3-command-chapter-1-intake-pass.md",
+    "source": "chapters/3/chapter3.tex:272-290",
+    "chapter": "Chapter 3"
   },
   {
-    "group": "ch03",
-    "chapter": 3,
-    "source": "chapters/3/chapter3.tex",
-    "source_lines": "338-368",
     "label": "lst:ch3-connection-wrapper-enforces-limits-structurally",
     "caption": "A connection wrapper that enforces limits structurally",
-    "style": "",
-    "path": "code/ch03/04-ch3-connection-wrapper-enforces-limits-structurally.py"
+    "file": "code/ch03/04_ch3-connection-wrapper-enforces-limits-structurally.py",
+    "source": "chapters/3/chapter3.tex:344-374",
+    "chapter": "Chapter 3"
   },
   {
-    "group": "ch03",
-    "chapter": 3,
-    "source": "chapters/3/chapter3.tex",
-    "source_lines": "392-412",
     "label": "lst:ch3-deterministic-session-preamble",
     "caption": "A deterministic session preamble",
-    "style": "",
-    "path": "code/ch03/05-ch3-deterministic-session-preamble.py"
+    "file": "code/ch03/05_ch3-deterministic-session-preamble.py",
+    "source": "chapters/3/chapter3.tex:398-418",
+    "chapter": "Chapter 3"
   },
   {
-    "group": "ch03",
-    "chapter": 3,
-    "source": "chapters/3/chapter3.tex",
-    "source_lines": "433-454",
     "label": "lst:ch3-encoding-discovered-defect-as-permanent",
     "caption": "Encoding a discovered defect as a permanent check",
-    "style": "",
-    "path": "code/ch03/06-ch3-encoding-discovered-defect-as-permanent.py"
+    "file": "code/ch03/06_ch3-encoding-discovered-defect-as-permanent.py",
+    "source": "chapters/3/chapter3.tex:439-460",
+    "chapter": "Chapter 3"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "65-101",
     "label": "lst:ch4-contract-readings-table",
-    "caption": "A contract for the \\texttt{readings} table",
-    "style": "plaincode",
-    "path": "code/ch04/01-ch4-contract-readings-table.md"
+    "caption": "A contract for the readings table",
+    "file": "code/ch04/01_ch4-contract-readings-table.yaml",
+    "source": "chapters/4/chapter4.tex:65-101",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "139-173",
     "label": "lst:ch4-pandera-schema-derived-from-contract",
     "caption": "A Pandera schema derived from the contract",
-    "style": "",
-    "path": "code/ch04/02-ch4-pandera-schema-derived-from-contract.py"
+    "file": "code/ch04/02_ch4-pandera-schema-derived-from-contract.py",
+    "source": "chapters/4/chapter4.tex:141-175",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "182-193",
     "label": "lst:ch4-validating-boundary-where-errors-are",
     "caption": "Validating at the boundary, where errors are cheapest",
-    "style": "",
-    "path": "code/ch04/03-ch4-validating-boundary-where-errors-are.py"
+    "file": "code/ch04/03_ch4-validating-boundary-where-errors-are.py",
+    "source": "chapters/4/chapter4.tex:184-195",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "271-291",
     "label": "lst:ch4-never-join-without-asserting-expected",
     "caption": "Never join without asserting the expected cardinality",
-    "style": "",
-    "path": "code/ch04/04-ch4-never-join-without-asserting-expected.py"
+    "file": "code/ch04/04_ch4-never-join-without-asserting-expected.py",
+    "source": "chapters/4/chapter4.tex:278-298",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "335-351",
     "label": "lst:ch4-pivot-after-uniqueness-check",
     "caption": "Pivoting only after checking uniqueness",
-    "style": "",
-    "path": "code/ch04/05-ch4-pivot-after-uniqueness-check.txt"
+    "file": "code/ch04/05_ch4-pivot-after-uniqueness-check.py",
+    "source": "chapters/4/chapter4.tex:345-361",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "375-388",
+    "label": "lst:ch4-groupby-grain-stated-and-checked",
+    "caption": "An aggregation that states and checks its output grain",
+    "file": "code/ch04/06_ch4-groupby-grain-stated-and-checked.py",
+    "source": "chapters/4/chapter4.tex:394-417",
+    "chapter": "Chapter 4"
+  },
+  {
+    "label": "lst:ch4-crosstab-with-margins",
+    "caption": "A cross-tabulation with its assumptions on display",
+    "file": "code/ch04/07_ch4-crosstab-with-margins.py",
+    "source": "chapters/4/chapter4.tex:441-453",
+    "chapter": "Chapter 4"
+  },
+  {
     "label": "lst:ch4-recording-absence-history-contract",
     "caption": "Recording the absence of history in the contract",
-    "style": "plaincode",
-    "path": "code/ch04/06-ch4-recording-absence-history-contract.md"
+    "file": "code/ch04/08_ch4-recording-absence-history-contract.yaml",
+    "source": "chapters/4/chapter4.tex:478-491",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "404-430",
     "label": "lst:ch4-completeness-against-expected-calendar-entity",
     "caption": "Completeness against an expected calendar and entity list",
-    "style": "",
-    "path": "code/ch04/07-ch4-completeness-against-expected-calendar-entity.py"
+    "file": "code/ch04/09_ch4-completeness-against-expected-calendar-entity.py",
+    "source": "chapters/4/chapter4.tex:507-533",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "461-492",
     "label": "lst:ch4-gate-runs-before-any-analysis",
     "caption": "A gate that runs before any analysis touches the data",
-    "style": "",
-    "path": "code/ch04/08-ch4-gate-runs-before-any-analysis.py"
+    "file": "code/ch04/10_ch4-gate-runs-before-any-analysis.py",
+    "source": "chapters/4/chapter4.tex:564-595",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "600-608",
     "label": "lst:ch4-walk-minimal",
     "caption": "Step 1: the minimum viable contract",
-    "style": "plaincode",
-    "path": "code/ch04/09-ch4-walk-minimal.md"
+    "file": "code/ch04/11_ch4-walk-minimal.yaml",
+    "source": "chapters/4/chapter4.tex:705-713",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "624-631",
     "label": "lst:ch4-walk-prove",
     "caption": "Step 3: prove the contract can fail",
-    "style": "",
-    "path": "code/ch04/10-ch4-walk-prove.py"
+    "file": "code/ch04/12_ch4-walk-prove.py",
+    "source": "chapters/4/chapter4.tex:729-736",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch04",
-    "chapter": 4,
-    "source": "chapters/4/chapter4.tex",
-    "source_lines": "668-688",
     "label": "lst:ch4-command-drafting-contract",
     "caption": "A command for drafting a contract",
-    "style": "plaincode",
-    "path": "code/ch04/11-ch4-command-drafting-contract.md"
+    "file": "code/ch04/13_ch4-command-drafting-contract.md",
+    "source": "chapters/4/chapter4.tex:773-793",
+    "chapter": "Chapter 4"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "57-80",
     "label": "lst:ch5-flagging-rather-than-overwriting",
     "caption": "Flagging rather than overwriting",
-    "style": "",
-    "path": "code/ch05/01-ch5-flagging-rather-than-overwriting.py"
+    "file": "code/ch05/01_ch5-flagging-rather-than-overwriting.py",
+    "source": "chapters/5/chapter5.tex:57-80",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "96-126",
     "label": "lst:ch5-ledger-entry-per-operation-written",
     "caption": "A ledger entry per operation, written to findings/",
-    "style": "",
-    "path": "code/ch05/02-ch5-ledger-entry-per-operation-written.py"
+    "file": "code/ch05/02_ch5-ledger-entry-per-operation-written.py",
+    "source": "chapters/5/chapter5.tex:96-126",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "210-238",
     "label": "lst:ch5-testing-mcar-assumption-you-can",
     "caption": "Testing the MCAR assumption you can actually test",
-    "style": "",
-    "path": "code/ch05/03-ch5-testing-mcar-assumption-you-can.py"
+    "file": "code/ch05/03_ch5-testing-mcar-assumption-you-can.py",
+    "source": "chapters/5/chapter5.tex:213-241",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "291-305",
     "label": "lst:ch5-per-sample",
     "caption": "Missingness per row, and what the distribution reveals",
-    "style": "",
-    "path": "code/ch05/04-ch5-per-sample.py"
+    "file": "code/ch05/04_ch5-per-sample.py",
+    "source": "chapters/5/chapter5.tex:296-310",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "312-321",
     "label": "lst:ch5-co-missing",
     "caption": "Which fields go missing together",
-    "style": "",
-    "path": "code/ch05/05-ch5-co-missing.py"
+    "file": "code/ch05/05_ch5-co-missing.py",
+    "source": "chapters/5/chapter5.tex:318-327",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "357-375",
     "label": "lst:ch5-missing-matrix",
     "caption": "A missingness matrix without an extra dependency",
-    "style": "",
-    "path": "code/ch05/06-ch5-missing-matrix.py"
+    "file": "code/ch05/06_ch5-missing-matrix.py",
+    "source": "chapters/5/chapter5.tex:364-382",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "390-417",
     "label": "lst:ch5-collapsing-redelivery-while-preserving-count",
     "caption": "Collapsing redelivery while preserving the count",
-    "style": "",
-    "path": "code/ch05/07-ch5-collapsing-redelivery-while-preserving-count.py"
+    "file": "code/ch05/07_ch5-collapsing-redelivery-while-preserving-count.py",
+    "source": "chapters/5/chapter5.tex:397-424",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "436-457",
     "label": "lst:ch5-detecting-unit-change-from-distribution",
     "caption": "Detecting a unit change from the distribution, not the schema",
-    "style": "",
-    "path": "code/ch05/08-ch5-detecting-unit-change-from-distribution.py"
+    "file": "code/ch05/08_ch5-detecting-unit-change-from-distribution.py",
+    "source": "chapters/5/chapter5.tex:447-468",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "468-500",
     "label": "lst:ch5-correcting-units-explicit-dated-rule",
     "caption": "Correcting the units with an explicit, dated rule",
-    "style": "",
-    "path": "code/ch05/09-ch5-correcting-units-explicit-dated-rule.py"
+    "file": "code/ch05/09_ch5-correcting-units-explicit-dated-rule.py",
+    "source": "chapters/5/chapter5.tex:479-511",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "530-553",
     "label": "lst:ch5-localising-ambiguous-nonexistent-wall-clock",
     "caption": "Localising ambiguous and nonexistent wall-clock times",
-    "style": "",
-    "path": "code/ch05/10-ch5-localising-ambiguous-nonexistent-wall-clock.py"
+    "file": "code/ch05/10_ch5-localising-ambiguous-nonexistent-wall-clock.py",
+    "source": "chapters/5/chapter5.tex:541-564",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "610-628",
     "label": "lst:ch5-cleaning-pipeline-order-encoded",
     "caption": "A cleaning pipeline with the order encoded",
-    "style": "",
-    "path": "code/ch05/11-ch5-cleaning-pipeline-order-encoded.py"
+    "file": "code/ch05/11_ch5-cleaning-pipeline-order-encoded.py",
+    "source": "chapters/5/chapter5.tex:621-639",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch05",
-    "chapter": 5,
-    "source": "chapters/5/chapter5.tex",
-    "source_lines": "717-736",
     "label": "lst:ch5-command-detects-but-never-treats",
     "caption": "A command that detects but never treats",
-    "style": "plaincode",
-    "path": "code/ch05/12-ch5-command-detects-but-never-treats.md"
+    "file": "code/ch05/12_ch5-command-detects-but-never-treats.md",
+    "source": "chapters/5/chapter5.tex:733-752",
+    "chapter": "Chapter 5"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "59-78",
     "label": "lst:ch6-centres",
     "caption": "All measures of centre, with the skew diagnostic",
-    "style": "",
-    "path": "code/ch06/01-ch6-centres.py"
+    "file": "code/ch06/01_ch6-centres.py",
+    "source": "chapters/6/chapter6.tex:66-85",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "151-168",
     "label": "lst:ch6-shape",
     "caption": "Shape measures, classical and robust side by side",
-    "style": "",
-    "path": "code/ch06/02-ch6-shape.py"
+    "file": "code/ch06/02_ch6-shape.py",
+    "source": "chapters/6/chapter6.tex:173-190",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "200-219",
     "label": "lst:ch6-fivenum",
     "caption": "Five-number summary with the box plot fences made explicit",
-    "style": "",
-    "path": "code/ch06/03-ch6-fivenum.py"
+    "file": "code/ch06/03_ch6-fivenum.py",
+    "source": "chapters/6/chapter6.tex:227-246",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "237-256",
     "label": "lst:ch6-full-profile",
     "caption": "The full descriptive profile",
-    "style": "",
-    "path": "code/ch06/04-ch6-full-profile.py"
+    "file": "code/ch06/04_ch6-full-profile.py",
+    "source": "chapters/6/chapter6.tex:265-284",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "369-395",
     "label": "lst:ch6-robust-location-spread-side-by",
     "caption": "Robust location and spread, side by side with the classical pair",
-    "style": "",
-    "path": "code/ch06/05-ch6-robust-location-spread-side-by.py"
+    "file": "code/ch06/05_ch6-robust-location-spread-side-by.py",
+    "source": "chapters/6/chapter6.tex:401-427",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "412-433",
     "label": "lst:ch6-quantile-profile-reveals-shape",
     "caption": "A quantile profile that reveals shape",
-    "style": "",
-    "path": "code/ch06/06-ch6-quantile-profile-reveals-shape.py"
+    "file": "code/ch06/06_ch6-quantile-profile-reveals-shape.py",
+    "source": "chapters/6/chapter6.tex:444-465",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "450-459",
     "label": "lst:ch6-quantile-method-changes-answer-small",
     "caption": "Quantile method changes the answer on small groups",
-    "style": "",
-    "path": "code/ch06/07-ch6-quantile-method-changes-answer-small.py"
+    "file": "code/ch06/07_ch6-quantile-method-changes-answer-small.py",
+    "source": "chapters/6/chapter6.tex:482-491",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "483-506",
+    "label": "lst:ch6-fit-and-diagnose-candidate-distributions",
+    "caption": "Fitting candidate distributions, with the failure located",
+    "file": "code/ch06/08_ch6-fit-and-diagnose-candidate-distributions.py",
+    "source": "chapters/6/chapter6.tex:536-561",
+    "chapter": "Chapter 6"
+  },
+  {
     "label": "lst:ch6-choosing-bin-width-deliberately-comparing",
     "caption": "Choosing bin width deliberately, and comparing rules",
-    "style": "",
-    "path": "code/ch06/08-ch6-choosing-bin-width-deliberately-comparing.py"
+    "file": "code/ch06/09_ch6-choosing-bin-width-deliberately-comparing.py",
+    "source": "chapters/6/chapter6.tex:593-616",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "546-562",
     "label": "lst:ch6-ecdf-which-invents-nothing",
     "caption": "The ECDF, which invents nothing",
-    "style": "",
-    "path": "code/ch06/09-ch6-ecdf-which-invents-nothing.py"
+    "file": "code/ch06/10_ch6-ecdf-which-invents-nothing.py",
+    "source": "chapters/6/chapter6.tex:654-670",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "580-605",
     "label": "lst:ch6-detecting-multimodality-without-eyeballing-every",
     "caption": "Detecting multimodality without eyeballing every column",
-    "style": "",
-    "path": "code/ch06/10-ch6-detecting-multimodality-without-eyeballing-every.py"
+    "file": "code/ch06/11_ch6-detecting-multimodality-without-eyeballing-every.py",
+    "source": "chapters/6/chapter6.tex:690-715",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "659-688",
     "label": "lst:ch6-transform-diagnostics-rather-than-transform",
     "caption": "Transform diagnostics rather than transform by habit",
-    "style": "",
-    "path": "code/ch06/11-ch6-transform-diagnostics-rather-than-transform.py"
+    "file": "code/ch06/12_ch6-transform-diagnostics-rather-than-transform.py",
+    "source": "chapters/6/chapter6.tex:770-799",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "706-724",
+    "label": "lst:ch6-boxcox-fitted-lambda-with-caution",
+    "caption": "Box-Cox with the fitted lambda treated as a finding",
+    "file": "code/ch06/13_ch6-boxcox-fitted-lambda-with-caution.py",
+    "source": "chapters/6/chapter6.tex:828-852",
+    "chapter": "Chapter 6"
+  },
+  {
     "label": "lst:ch6-quantile-by-quantile-comparison-two",
     "caption": "Quantile-by-quantile comparison of two segments",
-    "style": "",
-    "path": "code/ch06/12-ch6-quantile-by-quantile-comparison-two.py"
+    "file": "code/ch06/14_ch6-quantile-by-quantile-comparison-two.py",
+    "source": "chapters/6/chapter6.tex:869-887",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch06",
-    "chapter": 6,
-    "source": "chapters/6/chapter6.tex",
-    "source_lines": "798-817",
     "label": "lst:ch6-command-distributional-screening",
     "caption": "A command for distributional screening",
-    "style": "plaincode",
-    "path": "code/ch06/13-ch6-command-distributional-screening.md"
+    "file": "code/ch06/15_ch6-command-distributional-screening.md",
+    "source": "chapters/6/chapter6.tex:961-980",
+    "chapter": "Chapter 6"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "86-112",
     "label": "lst:ch7-same-comparison-encoded-three-ways",
     "caption": "The same comparison, encoded three ways",
-    "style": "",
-    "path": "code/ch07/01-ch7-same-comparison-encoded-three-ways.py"
+    "file": "code/ch07/01_ch7-same-comparison-encoded-three-ways.py",
+    "source": "chapters/7/chapter7.tex:92-118",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "210-233",
     "label": "lst:ch7-missingness-matrix-over-time-segment",
     "caption": "A missingness matrix over time and segment",
-    "style": "",
-    "path": "code/ch07/02-ch7-missingness-matrix-over-time-segment.py"
+    "file": "code/ch07/02_ch7-missingness-matrix-over-time-segment.py",
+    "source": "chapters/7/chapter7.tex:216-239",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "290-318",
     "label": "lst:ch7-comparison-plots",
     "caption": "Box, violin, and strip on the same data, for comparison",
-    "style": "",
-    "path": "code/ch07/03-ch7-comparison-plots.py"
+    "file": "code/ch07/03_ch7-comparison-plots.py",
+    "source": "chapters/7/chapter7.tex:298-326",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "331-361",
     "label": "lst:ch7-pairplot",
     "caption": "A pair plot that stays readable",
-    "style": "",
-    "path": "code/ch07/04-ch7-pairplot.py"
+    "file": "code/ch07/04_ch7-pairplot.py",
+    "source": "chapters/7/chapter7.tex:340-370",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "379-409",
     "label": "lst:ch7-heatmap",
     "caption": "A correlation heatmap that can actually be read",
-    "style": "",
-    "path": "code/ch07/05-ch7-heatmap.py"
+    "file": "code/ch07/05_ch7-heatmap.py",
+    "source": "chapters/7/chapter7.tex:389-419",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "423-452",
     "label": "lst:ch7-four-responses-overplotting-what-each",
     "caption": "Four responses to overplotting, with what each costs",
-    "style": "",
-    "path": "code/ch07/06-ch7-four-responses-overplotting-what-each.txt"
+    "file": "code/ch07/06_ch7-four-responses-overplotting-what-each.py",
+    "source": "chapters/7/chapter7.tex:433-462",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "523-547",
     "label": "lst:ch7-small-multiples-shared-scale-sorted",
     "caption": "Small multiples with a shared scale, sorted by effect",
-    "style": "",
-    "path": "code/ch07/07-ch7-small-multiples-shared-scale-sorted.py"
+    "file": "code/ch07/07_ch7-small-multiples-shared-scale-sorted.py",
+    "source": "chapters/7/chapter7.tex:534-558",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "568-582",
     "label": "lst:ch7-checking-figure-colourblind-greyscale-safety",
     "caption": "Checking a figure for colourblind and greyscale safety",
-    "style": "",
-    "path": "code/ch07/08-ch7-checking-figure-colourblind-greyscale-safety.py"
+    "file": "code/ch07/08_ch7-checking-figure-colourblind-greyscale-safety.py",
+    "source": "chapters/7/chapter7.tex:586-600",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "596-619",
     "label": "lst:ch7-annotating-things-reader-would-otherwise",
     "caption": "Annotating the things a reader would otherwise ask about",
-    "style": "",
-    "path": "code/ch07/09-ch7-annotating-things-reader-would-otherwise.txt"
+    "file": "code/ch07/09_ch7-annotating-things-reader-would-otherwise.py",
+    "source": "chapters/7/chapter7.tex:614-637",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch07",
-    "chapter": 7,
-    "source": "chapters/7/chapter7.tex",
-    "source_lines": "662-679",
+    "label": "lst:ch7-linked-exploration-plotly",
+    "caption": "Linked exploration with Plotly, hover carrying identity",
+    "file": "code/ch07/10_ch7-linked-exploration-plotly.py",
+    "source": "chapters/7/chapter7.tex:679-694",
+    "chapter": "Chapter 7"
+  },
+  {
     "label": "lst:ch7-command-exploratory-chart-batches",
     "caption": "A command for exploratory chart batches",
-    "style": "plaincode",
-    "path": "code/ch07/10-ch7-command-exploratory-chart-batches.md"
+    "file": "code/ch07/11_ch7-command-exploratory-chart-batches.md",
+    "source": "chapters/7/chapter7.tex:733-750",
+    "chapter": "Chapter 7"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "79-97",
     "label": "lst:ch8-pearson-spearman-together-because-gap",
     "caption": "Pearson and Spearman together, because the gap is the signal",
-    "style": "",
-    "path": "code/ch08/01-ch8-pearson-spearman-together-because-gap.py"
+    "file": "code/ch08/01_ch8-pearson-spearman-together-because-gap.py",
+    "source": "chapters/8/chapter8.tex:84-102",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "119-158",
     "label": "lst:ch8-screen-reports-nonlinearity-rather-than",
     "caption": "A screen that reports nonlinearity rather than hiding it",
-    "style": "",
-    "path": "code/ch08/02-ch8-screen-reports-nonlinearity-rather-than.py"
+    "file": "code/ch08/02_ch8-screen-reports-nonlinearity-rather-than.py",
+    "source": "chapters/8/chapter8.tex:124-163",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "201-232",
     "label": "lst:ch8-detecting-reversal-by-comparing-pooled",
     "caption": "Detecting reversal by comparing pooled and within-group slopes",
-    "style": "",
-    "path": "code/ch08/03-ch8-detecting-reversal-by-comparing-pooled.py"
+    "file": "code/ch08/03_ch8-detecting-reversal-by-comparing-pooled.py",
+    "source": "chapters/8/chapter8.tex:210-241",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "273-299",
     "label": "lst:ch8-stratified-association-does-relationship-survive",
     "caption": "Stratified association: does the relationship survive conditioning?",
-    "style": "",
-    "path": "code/ch08/04-ch8-stratified-association-does-relationship-survive.py"
+    "file": "code/ch08/04_ch8-stratified-association-does-relationship-survive.py",
+    "source": "chapters/8/chapter8.tex:292-318",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "332-354",
     "label": "lst:ch8-interaction-as-slope-variation-across",
     "caption": "Interaction as slope variation across strata",
-    "style": "",
-    "path": "code/ch08/05-ch8-interaction-as-slope-variation-across.py"
+    "file": "code/ch08/05_ch8-interaction-as-slope-variation-across.py",
+    "source": "chapters/8/chapter8.tex:351-373",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "384-403",
     "label": "lst:ch8-explore-confirm-separate-periods",
     "caption": "Explore and confirm on separate periods",
-    "style": "",
-    "path": "code/ch08/06-ch8-explore-confirm-separate-periods.py"
+    "file": "code/ch08/06_ch8-explore-confirm-separate-periods.py",
+    "source": "chapters/8/chapter8.tex:403-422",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "431-447",
     "label": "lst:ch8-partial",
     "caption": "Partial correlation, with the raw value for comparison",
-    "style": "",
-    "path": "code/ch08/07-ch8-partial.py"
+    "file": "code/ch08/07_ch8-partial.py",
+    "source": "chapters/8/chapter8.tex:454-470",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "490-506",
     "label": "lst:ch8-cramers",
     "caption": "Cram\\'er's V with a bias correction",
-    "style": "",
-    "path": "code/ch08/08-ch8-cramers.py"
+    "file": "code/ch08/08_ch8-cramers.py",
+    "source": "chapters/8/chapter8.tex:513-529",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch08",
-    "chapter": 8,
-    "source": "chapters/8/chapter8.tex",
-    "source_lines": "527-549",
     "label": "lst:ch8-command-screens-without-concluding",
     "caption": "A command that screens without concluding",
-    "style": "plaincode",
-    "path": "code/ch08/09-ch8-command-screens-without-concluding.md"
+    "file": "code/ch08/09_ch8-command-screens-without-concluding.md",
+    "source": "chapters/8/chapter8.tex:550-572",
+    "chapter": "Chapter 8"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "110-132",
     "label": "lst:ch9-ols-scratch",
     "caption": "Least squares from the definitions, to see the machinery",
-    "style": "",
-    "path": "code/ch09/01-ch9-ols-scratch.py"
+    "file": "code/ch09/01_ch9-ols-scratch.py",
+    "source": "chapters/9/chapter9.tex:110-132",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "178-194",
     "label": "lst:ch9-normal-eq",
     "caption": "Multiple regression via the normal equations",
-    "style": "",
-    "path": "code/ch09/02-ch9-normal-eq.py"
+    "file": "code/ch09/02_ch9-normal-eq.py",
+    "source": "chapters/9/chapter9.tex:184-200",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "214-230",
     "label": "lst:ch9-inference",
     "caption": "Slope inference, reported as an interval first",
-    "style": "",
-    "path": "code/ch09/03-ch9-inference.py"
+    "file": "code/ch09/03_ch9-inference.py",
+    "source": "chapters/9/chapter9.tex:220-236",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "300-322",
     "label": "lst:ch9-intervals",
     "caption": "Both intervals, computed together so they cannot be confused",
-    "style": "",
-    "path": "code/ch09/04-ch9-intervals.py"
+    "file": "code/ch09/04_ch9-intervals.py",
+    "source": "chapters/9/chapter9.tex:309-331",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "348-367",
     "label": "lst:ch9-extrapolation",
     "caption": "Refusing to extrapolate silently",
-    "style": "",
-    "path": "code/ch09/05-ch9-extrapolation.py"
+    "file": "code/ch09/05_ch9-extrapolation.py",
+    "source": "chapters/9/chapter9.tex:357-376",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "448-470",
     "label": "lst:ch9-residual-report",
     "caption": "Residual diagnostics that each name one assumption",
-    "style": "",
-    "path": "code/ch09/06-ch9-residual-report.py"
+    "file": "code/ch09/06_ch9-residual-report.py",
+    "source": "chapters/9/chapter9.tex:508-530",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "497-518",
     "label": "lst:ch9-influence",
     "caption": "The honest fragility measure: refit without the worst point",
-    "style": "",
-    "path": "code/ch09/07-ch9-influence.py"
+    "file": "code/ch09/07_ch9-influence.py",
+    "source": "chapters/9/chapter9.tex:558-579",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "554-574",
     "label": "lst:ch9-power",
     "caption": "Sample size and achieved power for a slope",
-    "style": "",
-    "path": "code/ch09/08-ch9-power.py"
+    "file": "code/ch09/08_ch9-power.py",
+    "source": "chapters/9/chapter9.tex:620-640",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "588-616",
     "label": "lst:ch9-worked",
     "caption": "The full sequence, from shape to guarded prediction",
-    "style": "",
-    "path": "code/ch09/09-ch9-worked.py"
+    "file": "code/ch09/09_ch9-worked.py",
+    "source": "chapters/9/chapter9.tex:655-683",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch09",
-    "chapter": 9,
-    "source": "chapters/9/chapter9.tex",
-    "source_lines": "706-728",
     "label": "lst:ch9-command",
     "caption": "A command for regression that reports rather than concludes",
-    "style": "plaincode",
-    "path": "code/ch09/10-ch9-command.md"
+    "file": "code/ch09/10_ch9-command.md",
+    "source": "chapters/9/chapter9.tex:773-795",
+    "chapter": "Chapter 9"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "55-69",
     "label": "lst:ch9-measuring-lag-distribution-so-you",
     "caption": "Measuring the lag distribution, so you know what to trust",
-    "style": "",
-    "path": "code/ch10/01-ch9-measuring-lag-distribution-so-you.py"
+    "file": "code/ch10/01_ch9-measuring-lag-distribution-so-you.py",
+    "source": "chapters/10/chapter10.tex:59-73",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "73-96",
     "label": "lst:ch9-completeness-curve-how-period-fills",
     "caption": "The completeness curve: how a period fills in over time",
-    "style": "",
-    "path": "code/ch10/02-ch9-completeness-curve-how-period-fills.py"
+    "file": "code/ch10/02_ch9-completeness-curve-how-period-fills.py",
+    "source": "chapters/10/chapter10.tex:77-100",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "187-206",
     "label": "lst:ch9-resampling-marks-own-boundaries",
     "caption": "Resampling that marks its own boundaries",
-    "style": "",
-    "path": "code/ch10/03-ch9-resampling-marks-own-boundaries.py"
+    "file": "code/ch10/03_ch9-resampling-marks-own-boundaries.py",
+    "source": "chapters/10/chapter10.tex:191-210",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "233-252",
     "label": "lst:ch9-decomposition-assumption-stated",
     "caption": "Decomposition, with the assumption stated",
-    "style": "",
-    "path": "code/ch10/04-ch9-decomposition-assumption-stated.py"
+    "file": "code/ch10/04_ch9-decomposition-assumption-stated.py",
+    "source": "chapters/10/chapter10.tex:241-260",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "280-304",
     "label": "lst:ch9-simple-robust-changepoint-screen",
     "caption": "A simple, robust changepoint screen",
-    "style": "",
-    "path": "code/ch10/05-ch9-simple-robust-changepoint-screen.py"
+    "file": "code/ch10/05_ch9-simple-robust-changepoint-screen.py",
+    "source": "chapters/10/chapter10.tex:288-312",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "328-346",
     "label": "lst:ch9-cohort-table-by-age-not",
     "caption": "Cohort table by age, not by calendar date",
-    "style": "",
-    "path": "code/ch10/06-ch9-cohort-table-by-age-not.py"
+    "file": "code/ch10/06_ch9-cohort-table-by-age-not.py",
+    "source": "chapters/10/chapter10.tex:336-354",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "355-366",
     "label": "lst:ch9-reporting-surviving-population-alongside-metric",
     "caption": "Reporting the surviving population alongside the metric",
-    "style": "",
-    "path": "code/ch10/07-ch9-reporting-surviving-population-alongside-metric.py"
+    "file": "code/ch10/07_ch9-reporting-surviving-population-alongside-metric.py",
+    "source": "chapters/10/chapter10.tex:363-374",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "401-417",
     "label": "lst:ch9-window-respects-both-event-time",
     "caption": "A window that respects both event time and arrival",
-    "style": "",
-    "path": "code/ch10/08-ch9-window-respects-both-event-time.py"
+    "file": "code/ch10/08_ch9-window-respects-both-event-time.py",
+    "source": "chapters/10/chapter10.tex:409-425",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch10",
-    "chapter": 10,
-    "source": "chapters/10/chapter10.tex",
-    "source_lines": "487-509",
     "label": "lst:ch9-command-temporal-profiling",
     "caption": "A command for temporal profiling",
-    "style": "plaincode",
-    "path": "code/ch10/09-ch9-command-temporal-profiling.md"
+    "file": "code/ch10/09_ch9-command-temporal-profiling.md",
+    "source": "chapters/10/chapter10.tex:495-517",
+    "chapter": "Chapter 10"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "63-88",
     "label": "lst:ch10-bootstrap-works-any-statistic",
     "caption": "A bootstrap that works on any statistic",
-    "style": "",
-    "path": "code/ch11/01-ch10-bootstrap-works-any-statistic.py"
+    "file": "code/ch11/01_ch10-bootstrap-works-any-statistic.py",
+    "source": "chapters/11/chapter11.tex:70-95",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "92-112",
     "label": "lst:ch10-bootstrapping-difference-which-usually-what",
     "caption": "Bootstrapping a difference, which is usually what you want",
-    "style": "",
-    "path": "code/ch11/02-ch10-bootstrapping-difference-which-usually-what.py"
+    "file": "code/ch11/02_ch10-bootstrapping-difference-which-usually-what.py",
+    "source": "chapters/11/chapter11.tex:99-119",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "131-155",
     "label": "lst:ch10-block-bootstrap-autocorrelated-series",
     "caption": "Block bootstrap for autocorrelated series",
-    "style": "",
-    "path": "code/ch11/03-ch10-block-bootstrap-autocorrelated-series.py"
+    "file": "code/ch11/03_ch10-block-bootstrap-autocorrelated-series.py",
+    "source": "chapters/11/chapter11.tex:138-162",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "190-211",
     "label": "lst:ch10-benjamini-hochberg-screen-many-comparisons",
-    "caption": "Benjamini--Hochberg on a screen of many comparisons",
-    "style": "",
-    "path": "code/ch11/04-ch10-benjamini-hochberg-screen-many-comparisons.py"
+    "caption": "Benjamini-Hochberg on a screen of many comparisons",
+    "file": "code/ch11/04_ch10-benjamini-hochberg-screen-many-comparisons.py",
+    "source": "chapters/11/chapter11.tex:197-218",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "231-253",
     "label": "lst:ch10-reporting-effect-size-units-people",
     "caption": "Reporting effect size in units people can act on",
-    "style": "",
-    "path": "code/ch11/05-ch10-reporting-effect-size-units-people.py"
+    "file": "code/ch11/05_ch10-reporting-effect-size-units-people.py",
+    "source": "chapters/11/chapter11.tex:239-261",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "291-305",
     "label": "lst:ch10-robust-univariate-outlier-detection",
     "caption": "Robust univariate outlier detection",
-    "style": "",
-    "path": "code/ch11/06-ch10-robust-univariate-outlier-detection.py"
+    "file": "code/ch11/06_ch10-robust-univariate-outlier-detection.py",
+    "source": "chapters/11/chapter11.tex:299-313",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "329-348",
     "label": "lst:ch10-outliers-relative-context-rather-than",
     "caption": "Outliers relative to context rather than globally",
-    "style": "",
-    "path": "code/ch11/07-ch10-outliers-relative-context-rather-than.py"
+    "file": "code/ch11/07_ch10-outliers-relative-context-rather-than.py",
+    "source": "chapters/11/chapter11.tex:339-358",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "416-432",
+    "label": "lst:ch10-dbscan-noise-as-outliers",
+    "caption": "DBSCAN: outliers as the points no cluster wants",
+    "file": "code/ch11/08_ch10-dbscan-noise-as-outliers.py",
+    "source": "chapters/11/chapter11.tex:392-415",
+    "chapter": "Chapter 11"
+  },
+  {
+    "label": "lst:ch10-isolation-forest-ranked-screen",
+    "caption": "Isolation Forest as a ranked multivariate screen",
+    "file": "code/ch11/09_ch10-isolation-forest-ranked-screen.py",
+    "source": "chapters/11/chapter11.tex:439-461",
+    "chapter": "Chapter 11"
+  },
+  {
     "label": "lst:ch10-quantile-n",
     "caption": "Is this quantile supported by enough data?",
-    "style": "",
-    "path": "code/ch11/08-ch10-quantile-n.py"
+    "file": "code/ch11/10_ch10-quantile-n.py",
+    "source": "chapters/11/chapter11.tex:589-605",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "462-471",
     "label": "lst:ch10-superiority",
     "caption": "Probability of superiority",
-    "style": "",
-    "path": "code/ch11/09-ch10-superiority.py"
+    "file": "code/ch11/11_ch10-superiority.py",
+    "source": "chapters/11/chapter11.tex:635-644",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch11",
-    "chapter": 11,
-    "source": "chapters/11/chapter11.tex",
-    "source_lines": "493-514",
     "label": "lst:ch10-command-uncertainty-quantification",
     "caption": "A command for uncertainty quantification",
-    "style": "plaincode",
-    "path": "code/ch11/10-ch10-command-uncertainty-quantification.md"
+    "file": "code/ch11/12_ch10-command-uncertainty-quantification.md",
+    "source": "chapters/11/chapter11.tex:666-687",
+    "chapter": "Chapter 11"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "95-113",
+    "label": "lst:ch12h-permutation-test-any-statistic",
+    "caption": "A permutation test for any statistic",
+    "file": "code/ch12/01_ch12h-permutation-test-any-statistic.py",
+    "source": "chapters/19/chapter19.tex:83-116",
+    "chapter": "Chapter 12"
+  },
+  {
+    "label": "lst:ch12h-normality-panel-with-interpretation",
+    "caption": "A normality panel that respects sample size",
+    "file": "code/ch12/02_ch12h-normality-panel-with-interpretation.py",
+    "source": "chapters/19/chapter19.tex:164-193",
+    "chapter": "Chapter 12"
+  },
+  {
+    "label": "lst:ch12h-two-group-report-all-three-views",
+    "caption": "A two-group report that checks itself",
+    "file": "code/ch12/03_ch12h-two-group-report-all-three-views.py",
+    "source": "chapters/19/chapter19.tex:283-312",
+    "chapter": "Chapter 12"
+  },
+  {
+    "label": "lst:ch12h-omnibus-then-posthoc-discipline",
+    "caption": "Omnibus first, pairwise after, corrected always",
+    "file": "code/ch12/04_ch12h-omnibus-then-posthoc-discipline.py",
+    "source": "chapters/19/chapter19.tex:339-369",
+    "chapter": "Chapter 12"
+  },
+  {
+    "label": "lst:ch12h-stationarity-both-nulls",
+    "caption": "ADF and KPSS together, four outcomes, one verdict",
+    "file": "code/ch12/05_ch12h-stationarity-both-nulls.py",
+    "source": "chapters/19/chapter19.tex:396-424",
+    "chapter": "Chapter 12"
+  },
+  {
+    "label": "lst:ch12h-ab-sample-size-before-data",
+    "caption": "Sample size before data, or the test is theatre",
+    "file": "code/ch12/06_ch12h-ab-sample-size-before-data.py",
+    "source": "chapters/19/chapter19.tex:459-478",
+    "chapter": "Chapter 12"
+  },
+  {
+    "label": "lst:ch12h-walkthrough-one-comparison",
+    "caption": "The whole comparison in one screen",
+    "file": "code/ch12/07_ch12h-walkthrough-one-comparison.py",
+    "source": "chapters/19/chapter19.tex:556-572",
+    "chapter": "Chapter 12"
+  },
+  {
+    "label": "lst:ch12h-command-test-selection",
+    "caption": "A command for choosing and running a test",
+    "file": "code/ch12/08_ch12h-command-test-selection.md",
+    "source": "chapters/19/chapter19.tex:603-627",
+    "chapter": "Chapter 12"
+  },
+  {
     "label": "lst:ch11-splitting-by-entity-not-by",
     "caption": "Splitting by entity, not by row",
-    "style": "",
-    "path": "code/ch12/01-ch11-splitting-by-entity-not-by.py"
+    "file": "code/ch13/01_ch11-splitting-by-entity-not-by.py",
+    "source": "chapters/12/chapter12.tex:99-117",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "128-152",
     "label": "lst:ch11-point-time-feature-builder",
     "caption": "A point-in-time feature builder",
-    "style": "",
-    "path": "code/ch12/02-ch11-point-time-feature-builder.py"
+    "file": "code/ch13/02_ch11-point-time-feature-builder.py",
+    "source": "chapters/12/chapter12.tex:136-160",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "156-173",
     "label": "lst:ch11-measuring-how-much-feature-was",
     "caption": "Measuring how much a feature was flattered by late data",
-    "style": "",
-    "path": "code/ch12/03-ch11-measuring-how-much-feature-was.py"
+    "file": "code/ch13/03_ch11-measuring-how-much-feature-was.py",
+    "source": "chapters/12/chapter12.tex:164-181",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "210-224",
     "label": "lst:ch11-encoding-cyclical-time-without-discontinuity",
     "caption": "Encoding cyclical time without a discontinuity",
-    "style": "",
-    "path": "code/ch12/04-ch11-encoding-cyclical-time-without-discontinuity.py"
+    "file": "code/ch13/04_ch11-encoding-cyclical-time-without-discontinuity.py",
+    "source": "chapters/12/chapter12.tex:218-232",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "237-268",
     "label": "lst:ch11-out-fold-target-encoding-smoothing",
     "caption": "Out-of-fold target encoding with smoothing",
-    "style": "",
-    "path": "code/ch12/05-ch11-out-fold-target-encoding-smoothing.py"
+    "file": "code/ch13/05_ch11-out-fold-target-encoding-smoothing.py",
+    "source": "chapters/12/chapter12.tex:247-278",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "288-307",
     "label": "lst:ch11-stability-feature-s-distribution-across",
     "caption": "Stability of a feature's distribution across periods",
-    "style": "",
-    "path": "code/ch12/06-ch11-stability-feature-s-distribution-across.py"
+    "file": "code/ch13/06_ch11-stability-feature-s-distribution-across.py",
+    "source": "chapters/12/chapter12.tex:301-320",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "381-400",
     "label": "lst:ch11-clustering-as-exploration",
     "caption": "Clustering as exploration, not final truth",
-    "style": "",
-    "path": "code/ch12/07-ch11-clustering-as-exploration.py"
+    "file": "code/ch13/07_ch11-clustering-as-exploration.py",
+    "source": "chapters/12/chapter12.tex:394-413",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch12",
-    "chapter": 12,
-    "source": "chapters/12/chapter12.tex",
-    "source_lines": "420-443",
     "label": "lst:ch11-command-audits-rather-than-generates",
     "caption": "A command that audits rather than generates",
-    "style": "plaincode",
-    "path": "code/ch12/08-ch11-command-audits-rather-than-generates.md"
+    "file": "code/ch13/08_ch11-command-audits-rather-than-generates.md",
+    "source": "chapters/12/chapter12.tex:433-456",
+    "chapter": "Chapter 13"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "57-86",
+    "label": "lst:ch13m-baseline-suite-priced-in-units",
+    "caption": "A baseline suite, priced in the units of the decision",
+    "file": "code/ch14/01_ch13m-baseline-suite-priced-in-units.py",
+    "source": "chapters/20/chapter20.tex:44-71",
+    "chapter": "Chapter 14"
+  },
+  {
+    "label": "lst:ch13m-walk-forward-grouped-split",
+    "caption": "Walk-forward evaluation with an embargo gap",
+    "file": "code/ch14/02_ch13m-walk-forward-grouped-split.py",
+    "source": "chapters/20/chapter20.tex:113-136",
+    "chapter": "Chapter 14"
+  },
+  {
+    "label": "lst:ch13m-error-slices-worst-first",
+    "caption": "Slice the errors, worst first, with support counts",
+    "file": "code/ch14/03_ch13m-error-slices-worst-first.py",
+    "source": "chapters/20/chapter20.tex:202-228",
+    "chapter": "Chapter 14"
+  },
+  {
+    "label": "lst:ch13m-command-evaluation",
+    "caption": "A command for honest model evaluation",
+    "file": "code/ch14/04_ch13m-command-evaluation.md",
+    "source": "chapters/20/chapter20.tex:312-335",
+    "chapter": "Chapter 14"
+  },
+  {
     "label": "lst:ch12-profile-categorical-columns",
     "caption": "A profile for categorical columns",
-    "style": "",
-    "path": "code/ch13/01-ch12-profile-categorical-columns.py"
+    "file": "code/ch15/01_ch12-profile-categorical-columns.py",
+    "source": "chapters/13/chapter13.tex:64-93",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "96-108",
     "label": "lst:ch12-grouping-tail-stated-reproducible-rule",
     "caption": "Grouping the tail with a stated, reproducible rule",
-    "style": "",
-    "path": "code/ch13/02-ch12-grouping-tail-stated-reproducible-rule.py"
+    "file": "code/ch15/02_ch12-grouping-tail-stated-reproducible-rule.py",
+    "source": "chapters/13/chapter13.tex:103-115",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "135-163",
     "label": "lst:ch12-structural-profiling-text-column",
     "caption": "Structural profiling of a text column",
-    "style": "",
-    "path": "code/ch13/03-ch12-structural-profiling-text-column.py"
+    "file": "code/ch15/03_ch12-structural-profiling-text-column.py",
+    "source": "chapters/13/chapter13.tex:142-170",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "187-206",
     "label": "lst:ch13-email-metadata-profile",
     "caption": "Email-style metadata profile",
-    "style": "",
-    "path": "code/ch13/04-ch13-email-metadata-profile.py"
+    "file": "code/ch15/04_ch13-email-metadata-profile.py",
+    "source": "chapters/13/chapter13.tex:195-214",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "214-227",
     "label": "lst:ch13-email-keyword-profile",
     "caption": "Simple keyword profile for message bodies",
-    "style": "",
-    "path": "code/ch13/05-ch13-email-keyword-profile.py"
+    "file": "code/ch15/05_ch13-email-keyword-profile.py",
+    "source": "chapters/13/chapter13.tex:223-236",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "242-261",
     "label": "lst:ch12-screening-text-post-hoc-contamination",
     "caption": "Screening text for post-hoc contamination",
-    "style": "",
-    "path": "code/ch13/06-ch12-screening-text-post-hoc-contamination.py"
+    "file": "code/ch15/06_ch12-screening-text-post-hoc-contamination.py",
+    "source": "chapters/13/chapter13.tex:251-270",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "294-316",
     "label": "lst:ch12-coordinate-validation-covering-common-failures",
     "caption": "Coordinate validation covering the common failures",
-    "style": "",
-    "path": "code/ch13/07-ch12-coordinate-validation-covering-common-failures.py"
+    "file": "code/ch15/07_ch12-coordinate-validation-covering-common-failures.py",
+    "source": "chapters/13/chapter13.tex:303-325",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "349-370",
     "label": "lst:ch12-graph-diagnostics-reveal-data-quality",
     "caption": "Graph diagnostics that reveal data-quality problems",
-    "style": "",
-    "path": "code/ch13/08-ch12-graph-diagnostics-reveal-data-quality.py"
+    "file": "code/ch15/08_ch12-graph-diagnostics-reveal-data-quality.py",
+    "source": "chapters/13/chapter13.tex:358-379",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "383-409",
     "label": "lst:ch12-connected-components-union-find",
     "caption": "Connected components with union-find",
-    "style": "",
-    "path": "code/ch13/09-ch12-connected-components-union-find.py"
+    "file": "code/ch15/09_ch12-connected-components-union-find.py",
+    "source": "chapters/13/chapter13.tex:394-420",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "423-455",
     "label": "lst:ch12-sessionisation-by-inactivity-gap",
     "caption": "Sessionisation by inactivity gap",
-    "style": "",
-    "path": "code/ch13/10-ch12-sessionisation-by-inactivity-gap.py"
+    "file": "code/ch15/10_ch12-sessionisation-by-inactivity-gap.py",
+    "source": "chapters/13/chapter13.tex:434-466",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch13",
-    "chapter": 13,
-    "source": "chapters/13/chapter13.tex",
-    "source_lines": "474-504",
     "label": "lst:ch12-command-profiling-non-numeric-columns",
     "caption": "A command for profiling non-numeric columns",
-    "style": "plaincode",
-    "path": "code/ch13/11-ch12-command-profiling-non-numeric-columns.md"
+    "file": "code/ch15/11_ch12-command-profiling-non-numeric-columns.md",
+    "source": "chapters/13/chapter13.tex:485-515",
+    "chapter": "Chapter 15"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "90-105",
     "label": "lst:ch13-partitioned-layout-trade-off",
     "caption": "Partitioned layout, and its trade-off",
-    "style": "plaincode",
-    "path": "code/ch14/01-ch13-partitioned-layout-trade-off.md"
+    "file": "code/ch16/01_ch13-partitioned-layout-trade-off.txt",
+    "source": "chapters/14/chapter14.tex:94-109",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "109-132",
     "label": "lst:ch13-writing-partitioned-dataset-sensible-size",
     "caption": "Writing a partitioned dataset with a sensible size target",
-    "style": "",
-    "path": "code/ch14/02-ch13-writing-partitioned-dataset-sensible-size.py"
+    "file": "code/ch16/02_ch13-writing-partitioned-dataset-sensible-size.py",
+    "source": "chapters/14/chapter14.tex:113-136",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "140-163",
     "label": "lst:ch13-profiling-dataset-larger-than-memory",
     "caption": "Profiling a dataset larger than memory",
-    "style": "",
-    "path": "code/ch14/03-ch13-profiling-dataset-larger-than-memory.py"
+    "file": "code/ch16/03_ch13-profiling-dataset-larger-than-memory.py",
+    "source": "chapters/14/chapter14.tex:147-170",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "178-189",
     "label": "lst:ch13-grain-check-from-chapter-1",
     "caption": "The grain check from Chapter 1, at scale",
-    "style": "",
-    "path": "code/ch14/04-ch13-grain-check-from-chapter-1.py"
+    "file": "code/ch16/04_ch13-grain-check-from-chapter-1.py",
+    "source": "chapters/14/chapter14.tex:185-196",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "215-236",
     "label": "lst:ch13-lazy-pipeline-reads-only-what",
     "caption": "A lazy pipeline that reads only what it needs",
-    "style": "",
-    "path": "code/ch14/05-ch13-lazy-pipeline-reads-only-what.py"
+    "file": "code/ch16/05_ch13-lazy-pipeline-reads-only-what.py",
+    "source": "chapters/14/chapter14.tex:222-243",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "245-251",
     "label": "lst:ch13-streaming-aggregations-larger-than-memory",
     "caption": "Streaming for aggregations larger than memory",
-    "style": "",
-    "path": "code/ch14/06-ch13-streaming-aggregations-larger-than-memory.txt"
+    "file": "code/ch16/06_ch13-streaming-aggregations-larger-than-memory.py",
+    "source": "chapters/14/chapter14.tex:252-258",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "291-304",
     "label": "lst:ch13-dask-exploration-shuffle-warning",
     "caption": "Dask for exploration, with the shuffle warning",
-    "style": "",
-    "path": "code/ch14/07-ch13-dask-exploration-shuffle-warning.py"
+    "file": "code/ch16/07_ch13-dask-exploration-shuffle-warning.py",
+    "source": "chapters/14/chapter14.tex:298-311",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "320-350",
     "label": "lst:ch13-stratified-sampling-preserves-small-strata",
     "caption": "Stratified sampling that preserves small strata",
-    "style": "",
-    "path": "code/ch14/08-ch13-stratified-sampling-preserves-small-strata.py"
+    "file": "code/ch16/08_ch13-stratified-sampling-preserves-small-strata.py",
+    "source": "chapters/14/chapter14.tex:327-357",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch14",
-    "chapter": 14,
-    "source": "chapters/14/chapter14.tex",
-    "source_lines": "420-439",
     "label": "lst:ch13-command-translating-not-deciding",
     "caption": "A command for translating, not deciding",
-    "style": "plaincode",
-    "path": "code/ch14/09-ch13-command-translating-not-deciding.md"
+    "file": "code/ch16/09_ch13-command-translating-not-deciding.md",
+    "source": "chapters/14/chapter14.tex:427-446",
+    "chapter": "Chapter 16"
   },
   {
-    "group": "ch15",
-    "chapter": 15,
-    "source": "chapters/15/chapter15.tex",
-    "source_lines": "73-103",
     "label": "lst:ch14-diffable-profile",
     "caption": "A diffable profile snapshot",
-    "style": "",
-    "path": "code/ch15/01-ch14-diffable-profile.py"
+    "file": "code/ch17/01_ch14-diffable-profile.py",
+    "source": "chapters/15/chapter15.tex:76-106",
+    "chapter": "Chapter 17"
   },
   {
-    "group": "ch15",
-    "chapter": 15,
-    "source": "chapters/15/chapter15.tex",
-    "source_lines": "112-150",
     "label": "lst:ch14-profile-diff",
     "caption": "Diffing two profiles with a materiality threshold",
-    "style": "",
-    "path": "code/ch15/02-ch14-profile-diff.py"
+    "file": "code/ch17/02_ch14-profile-diff.py",
+    "source": "chapters/15/chapter15.tex:115-153",
+    "chapter": "Chapter 17"
   },
   {
-    "group": "ch15",
-    "chapter": 15,
-    "source": "chapters/15/chapter15.tex",
-    "source_lines": "186-215",
     "label": "lst:ch14-drift-report",
     "caption": "Drift detection using effect size, not significance",
-    "style": "",
-    "path": "code/ch15/03-ch14-drift-report.py"
+    "file": "code/ch17/03_ch14-drift-report.py",
+    "source": "chapters/15/chapter15.tex:189-218",
+    "chapter": "Chapter 17"
   },
   {
-    "group": "ch15",
-    "chapter": 15,
-    "source": "chapters/15/chapter15.tex",
-    "source_lines": "261-287",
     "label": "lst:ch14-alert",
     "caption": "An alert carrying enough context to act on",
-    "style": "",
-    "path": "code/ch15/04-ch14-alert.py"
+    "file": "code/ch17/04_ch14-alert.py",
+    "source": "chapters/15/chapter15.tex:266-292",
+    "chapter": "Chapter 17"
   },
   {
-    "group": "ch15",
-    "chapter": 15,
-    "source": "chapters/15/chapter15.tex",
-    "source_lines": "321-345",
     "label": "lst:ch14-check-registry",
     "caption": "A registry that makes silent checks visible",
-    "style": "plaincode",
-    "path": "code/ch15/05-ch14-check-registry.md"
+    "file": "code/ch17/05_ch14-check-registry.yaml",
+    "source": "chapters/15/chapter15.tex:326-350",
+    "chapter": "Chapter 17"
   },
   {
-    "group": "ch15",
-    "chapter": 15,
-    "source": "chapters/15/chapter15.tex",
-    "source_lines": "366-384",
     "label": "lst:ch14-monitoring-command",
     "caption": "A command for implementing checks from a registry",
-    "style": "plaincode",
-    "path": "code/ch15/06-ch14-monitoring-command.md"
+    "file": "code/ch17/06_ch14-monitoring-command.md",
+    "source": "chapters/15/chapter15.tex:371-389",
+    "chapter": "Chapter 17"
   },
   {
-    "group": "ch16",
-    "chapter": 16,
-    "source": "chapters/16/chapter16.tex",
-    "source_lines": "66-79",
     "label": "lst:ch15-query-not-answer",
     "caption": "Asking for verifiable artefacts rather than claims",
-    "style": "plaincode",
-    "path": "code/ch16/01-ch15-query-not-answer.md"
+    "file": "code/ch18/01_ch15-query-not-answer.txt",
+    "source": "chapters/16/chapter16.tex:68-81",
+    "chapter": "Chapter 18"
   },
   {
-    "group": "ch16",
-    "chapter": 16,
-    "source": "chapters/16/chapter16.tex",
-    "source_lines": "93-105",
     "label": "lst:ch15-negative-result",
     "caption": "Forcing the disconfirming check",
-    "style": "plaincode",
-    "path": "code/ch16/02-ch15-negative-result.txt"
+    "file": "code/ch18/02_ch15-negative-result.md",
+    "source": "chapters/16/chapter16.tex:96-108",
+    "chapter": "Chapter 18"
   },
   {
-    "group": "ch16",
-    "chapter": 16,
-    "source": "chapters/16/chapter16.tex",
-    "source_lines": "129-166",
     "label": "lst:ch15-workflow",
     "caption": "An intake workflow with verification gates between steps",
-    "style": "plaincode",
-    "path": "code/ch16/03-ch15-workflow.md"
+    "file": "code/ch18/03_ch15-workflow.md",
+    "source": "chapters/16/chapter16.tex:136-173",
+    "chapter": "Chapter 18"
   },
   {
-    "group": "ch16",
-    "chapter": 16,
-    "source": "chapters/16/chapter16.tex",
-    "source_lines": "274-293",
     "label": "lst:ch15-audit-command",
     "caption": "Auditing the project's own agent configuration",
-    "style": "plaincode",
-    "path": "code/ch16/04-ch15-audit-command.md"
+    "file": "code/ch18/04_ch15-audit-command.md",
+    "source": "chapters/16/chapter16.tex:280-299",
+    "chapter": "Chapter 18"
   },
   {
-    "group": "ch16",
-    "chapter": 16,
-    "source": "chapters/16/chapter16.tex",
-    "source_lines": "359-363",
     "label": "lst:ch15-turn1",
     "caption": "Turn 1: establish what is already known",
-    "style": "plaincode",
-    "path": "code/ch16/05-ch15-turn1.txt"
+    "file": "code/ch18/05_ch15-turn1.txt",
+    "source": "chapters/16/chapter16.tex:366-370",
+    "chapter": "Chapter 18"
   },
   {
-    "group": "ch16",
-    "chapter": 16,
-    "source": "chapters/16/chapter16.tex",
-    "source_lines": "372-377",
     "label": "lst:ch15-turn2",
     "caption": "Turn 2: enumerate before testing",
-    "style": "plaincode",
-    "path": "code/ch16/06-ch15-turn2.txt"
+    "file": "code/ch18/06_ch15-turn2.txt",
+    "source": "chapters/16/chapter16.tex:380-385",
+    "chapter": "Chapter 18"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "46-55",
     "label": "lst:ch17-naive-first-look",
     "caption": "The obvious first comparison, which is wrong",
-    "style": "",
-    "path": "code/ch17/01-ch17-naive-first-look.py"
+    "file": "code/ch19/01_ch17-naive-first-look.py",
+    "source": "chapters/17/chapter17.tex:46-55",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "78-101",
     "label": "lst:ch17-corrected-pipeline",
     "caption": "The corrected pipeline, reusing earlier chapters' functions",
-    "style": "",
-    "path": "code/ch17/02-ch17-corrected-pipeline.py"
+    "file": "code/ch19/02_ch17-corrected-pipeline.py",
+    "source": "chapters/17/chapter17.tex:79-102",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "133-142",
     "label": "lst:ch17-simpson",
     "caption": "Simpson check on the pilot comparison",
-    "style": "",
-    "path": "code/ch17/03-ch17-simpson.py"
+    "file": "code/ch19/03_ch17-simpson.py",
+    "source": "chapters/17/chapter17.tex:137-146",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "150-159",
     "label": "lst:ch17-stratified",
     "caption": "Conditioning on site age",
-    "style": "",
-    "path": "code/ch17/04-ch17-stratified.py"
+    "file": "code/ch19/04_ch17-stratified.py",
+    "source": "chapters/17/chapter17.tex:154-163",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "181-194",
     "label": "lst:ch17-bootstrap",
     "caption": "Interval for the effect within the oldest site stratum",
-    "style": "",
-    "path": "code/ch17/05-ch17-bootstrap.py"
+    "file": "code/ch19/05_ch17-bootstrap.py",
+    "source": "chapters/17/chapter17.tex:185-198",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "209-246",
     "label": "lst:ch17-findings-template",
     "caption": "The findings document structure",
-    "style": "plaincode",
-    "path": "code/ch17/06-ch17-findings-template.md"
+    "file": "code/ch19/06_ch17-findings-template.md",
+    "source": "chapters/17/chapter17.tex:213-250",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "309-331",
     "label": "lst:ch17-decision-log",
     "caption": "A decision log entry",
-    "style": "plaincode",
-    "path": "code/ch17/07-ch17-decision-log.md"
+    "file": "code/ch19/07_ch17-decision-log.md",
+    "source": "chapters/17/chapter17.tex:314-336",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "349-351",
     "label": "lst:ch17-walk-naive",
     "caption": "Step 1: reproduce the vendor's number",
-    "style": "plaincode",
-    "path": "code/ch17/08-ch17-walk-naive.sh"
+    "file": "code/ch19/08_ch17-walk-naive.sh",
+    "source": "chapters/17/chapter17.tex:355-357",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch17",
-    "chapter": 17,
-    "source": "chapters/17/chapter17.tex",
-    "source_lines": "401-421",
     "label": "lst:ch17-report-command",
     "caption": "A command for drafting the findings document",
-    "style": "plaincode",
-    "path": "code/ch17/09-ch17-report-command.md"
+    "file": "code/ch19/09_ch17-report-command.md",
+    "source": "chapters/17/chapter17.tex:407-427",
+    "chapter": "Chapter 19"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "34-45",
     "label": "lst:ch18-output-tree",
     "caption": "Expected capstone output",
-    "style": "plaincode",
-    "path": "code/ch18/01-ch18-output-tree.txt"
+    "file": "code/ch20/01_ch18-output-tree.txt",
+    "source": "chapters/18/chapter18.tex:36-47",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "59-88",
     "label": "lst:ch18-manifest",
     "caption": "Writing the capstone manifest",
-    "style": "pythoncode",
-    "path": "code/ch18/02-ch18-manifest.py"
+    "file": "code/ch20/02_ch18-manifest.py",
+    "source": "chapters/18/chapter18.tex:62-91",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "101-130",
     "label": "lst:ch18-contracts",
-    "caption": "Validating the core \\texttt{seaops} contracts",
-    "style": "pythoncode",
-    "path": "code/ch18/03-ch18-contracts.py"
+    "caption": "Validating the core seaops contracts",
+    "file": "code/ch20/03_ch18-contracts.py",
+    "source": "chapters/18/chapter18.tex:104-133",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "145-166",
     "label": "lst:ch18-duckdb-profile",
     "caption": "DuckDB profile over raw readings",
-    "style": "pythoncode",
-    "path": "code/ch18/04-ch18-duckdb-profile.py"
+    "file": "code/ch20/04_ch18-duckdb-profile.py",
+    "source": "chapters/18/chapter18.tex:149-170",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "179-207",
     "label": "lst:ch18-cleaning-ledger",
     "caption": "Cleaning readings while preserving evidence",
-    "style": "pythoncode",
-    "path": "code/ch18/05-ch18-cleaning-ledger.py"
+    "file": "code/ch20/05_ch18-cleaning-ledger.py",
+    "source": "chapters/18/chapter18.tex:184-212",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "219-238",
     "label": "lst:ch18-time-cutoff",
     "caption": "Recording the freshness cutoff before analysis",
-    "style": "pythoncode",
-    "path": "code/ch18/06-ch18-time-cutoff.py"
+    "file": "code/ch20/06_ch18-time-cutoff.py",
+    "source": "chapters/18/chapter18.tex:225-244",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "278-288",
     "label": "lst:ch18-effect-table",
     "caption": "Writing the final effect table",
-    "style": "pythoncode",
-    "path": "code/ch18/07-ch18-effect-table.py"
+    "file": "code/ch20/07_ch18-effect-table.py",
+    "source": "chapters/18/chapter18.tex:286-296",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "ch18",
-    "chapter": 18,
-    "source": "chapters/18/chapter18.tex",
-    "source_lines": "301-312",
     "label": "lst:ch18-ai-review",
     "caption": "A guarded report-review prompt",
-    "style": "plaincode",
-    "path": "code/ch18/08-ch18-ai-review.md"
+    "file": "code/ch20/08_ch18-ai-review.md",
+    "source": "chapters/18/chapter18.tex:310-321",
+    "chapter": "Chapter 20"
   },
   {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "18-44",
-    "label": "lst:appC-rules",
-    "caption": "AGENTS.md template",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/01-appc-rules.md"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "53-66",
-    "label": "lst:appC-intake",
-    "caption": "Intake pass",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/02-appc-intake.txt"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "68-86",
-    "label": "lst:appC-contract",
-    "caption": "Contract drafting",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/03-appc-contract.txt"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "90-107",
-    "label": "lst:appC-cleaning",
-    "caption": "Cleaning scan that never treats",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/04-appc-cleaning.txt"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "111-127",
-    "label": "lst:appC-relationships",
-    "caption": "Relationship screen without conclusions",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/05-appc-relationships.txt"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "129-146",
-    "label": "lst:appC-uncertainty",
-    "caption": "Uncertainty quantification",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/06-appc-uncertainty.txt"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "148-163",
-    "label": "lst:appC-leakage",
-    "caption": "Leakage audit",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/07-appc-leakage.txt"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "167-181",
-    "label": "lst:appC-report",
-    "caption": "Findings document draft",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/08-appc-report.md"
-  },
-  {
-    "group": "appendices/ai_prompts",
-    "chapter": null,
-    "source": "appendices/ai-prompts.tex",
-    "source_lines": "183-196",
-    "label": "lst:appC-audit",
-    "caption": "Auditing your own agent setup",
-    "style": "plaincode",
-    "path": "code/appendices/ai_prompts/09-appc-audit.txt"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "34-48",
-    "label": "lst:app-cheat-eda-flow-code",
-    "caption": "Run the EDA flow as a visible checklist",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/01-app-cheat-eda-flow-code.py"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "78-90",
-    "label": "lst:app-cheat-chart-code",
-    "caption": "Choose a first-pass chart from variable roles",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/02-app-cheat-chart-code.py"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "123-136",
-    "label": "lst:app-cheat-safe-merge",
-    "caption": "Safe merge pattern for EDA",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/03-app-cheat-safe-merge.txt"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "169-181",
-    "label": "lst:app-cheat-robust-profile",
-    "caption": "Robust numeric profile",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/04-app-cheat-robust-profile.py"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "191-203",
-    "label": "lst:app-cheat-grouped-summary",
-    "caption": "Grouped summary pattern",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/05-app-cheat-grouped-summary.txt"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "238-253",
-    "label": "lst:app-cheat-correlation-code",
-    "caption": "Correlation screen with pair counts",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/06-app-cheat-correlation-code.txt"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "283-295",
-    "label": "lst:app-cheat-time-code",
-    "caption": "Mark incomplete recent buckets",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/07-app-cheat-time-code.txt"
-  },
-  {
-    "group": "appendices/eda_cheatsheets",
-    "chapter": null,
-    "source": "appendices/eda-cheatsheets.tex",
-    "source_lines": "325-337",
-    "label": "lst:app-cheat-regex-profile",
-    "caption": "Small regex profile for text columns",
-    "style": "",
-    "path": "code/appendices/eda_cheatsheets/08-app-cheat-regex-profile.txt"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "16-25",
-    "label": "lst:appD-peek",
-    "caption": "Stratified peek: boundaries are where defects live",
-    "style": "",
-    "path": "code/appendices/python_recipes/01-appd-peek.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "30-43",
-    "label": "lst:appD-grain",
-    "caption": "Grain test with violation classification",
-    "style": "",
-    "path": "code/appendices/python_recipes/02-appd-grain.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "45-60",
-    "label": "lst:appD-profile",
-    "caption": "Column profile focused on decisions",
-    "style": "",
-    "path": "code/appendices/python_recipes/03-appd-profile.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "66-75",
-    "label": "lst:appD-safemerge",
-    "caption": "Merge with an asserted cardinality",
-    "style": "",
-    "path": "code/appendices/python_recipes/04-appd-safemerge.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "77-91",
-    "label": "lst:appD-safequery",
-    "caption": "Read-only query wrapper with a truncation guard",
-    "style": "",
-    "path": "code/appendices/python_recipes/05-appd-safequery.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "99-109",
-    "label": "lst:appD-sentinels",
-    "caption": "Mask sentinels while preserving the original",
-    "style": "",
-    "path": "code/appendices/python_recipes/06-appd-sentinels.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "111-122",
-    "label": "lst:appD-units",
-    "caption": "Detect a unit change from the distribution",
-    "style": "",
-    "path": "code/appendices/python_recipes/07-appd-units.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "124-138",
-    "label": "lst:appD-tz",
-    "caption": "Localise wall-clock times, surfacing DST problems",
-    "style": "",
-    "path": "code/appendices/python_recipes/08-appd-tz.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "142-154",
-    "label": "lst:appD-robust",
-    "caption": "Robust and classical summaries side by side",
-    "style": "",
-    "path": "code/appendices/python_recipes/09-appd-robust.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "159-164",
-    "label": "lst:appD-ecdf",
-    "caption": "Empirical CDF",
-    "style": "",
-    "path": "code/appendices/python_recipes/10-appd-ecdf.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "166-173",
-    "label": "lst:appD-bins",
-    "caption": "Bin widths by two rules",
-    "style": "",
-    "path": "code/appendices/python_recipes/11-appd-bins.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "177-188",
-    "label": "lst:appD-bootstrap",
-    "caption": "Percentile bootstrap for any statistic",
-    "style": "",
-    "path": "code/appendices/python_recipes/12-appd-bootstrap.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "193-201",
-    "label": "lst:appD-outliers",
-    "caption": "Robust outlier flags",
-    "style": "",
-    "path": "code/appendices/python_recipes/13-appd-outliers.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "205-219",
-    "label": "lst:appD-simpson",
-    "caption": "Simpson check",
-    "style": "",
-    "path": "code/appendices/python_recipes/14-appd-simpson.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "221-233",
-    "label": "lst:appD-asof",
-    "caption": "Point-in-time feature aggregation",
-    "style": "",
-    "path": "code/appendices/python_recipes/15-appd-asof.py"
-  },
-  {
-    "group": "appendices/python_recipes",
-    "chapter": null,
-    "source": "appendices/python-recipes.tex",
-    "source_lines": "241-255",
-    "label": "lst:appD-prov",
-    "caption": "Stamp every artefact with its four inputs",
-    "style": "",
-    "path": "code/appendices/python_recipes/16-appd-prov.py"
-  },
-  {
-    "group": "appendices/seaops_dataset",
-    "chapter": null,
-    "source": "appendices/seaops-dataset.tex",
-    "source_lines": "11-16",
     "label": "lst:appA-generate",
     "caption": "Generating the dataset",
-    "style": "plaincode",
-    "path": "code/appendices/seaops_dataset/01-appa-generate.sh"
+    "file": "appendices/seaops_dataset/01_appA-generate.sh",
+    "source": "appendices/seaops-dataset.tex:16-21",
+    "chapter": "Appendix (seaops-dataset)"
   },
   {
-    "group": "appendices/seaops_dataset",
-    "chapter": null,
-    "source": "appendices/seaops-dataset.tex",
-    "source_lines": "79-88",
     "label": "lst:appA-toggle",
     "caption": "Pricing a single defect",
-    "style": "",
-    "path": "code/appendices/seaops_dataset/02-appa-toggle.py"
+    "file": "appendices/seaops_dataset/02_appA-toggle.py",
+    "source": "appendices/seaops-dataset.tex:84-93",
+    "chapter": "Appendix (seaops-dataset)"
+  },
+  {
+    "label": "lst:app-cheat-eda-flow-code",
+    "caption": "Run the EDA flow as a visible checklist",
+    "file": "appendices/cheatsheets/01_app-cheat-eda-flow-code.py",
+    "source": "appendices/eda-cheatsheets.tex:34-48",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:app-cheat-chart-code",
+    "caption": "Choose a first-pass chart from variable roles",
+    "file": "appendices/cheatsheets/02_app-cheat-chart-code.py",
+    "source": "appendices/eda-cheatsheets.tex:78-90",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:app-cheat-safe-merge",
+    "caption": "Safe merge pattern for EDA",
+    "file": "appendices/cheatsheets/03_app-cheat-safe-merge.py",
+    "source": "appendices/eda-cheatsheets.tex:123-136",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:app-cheat-robust-profile",
+    "caption": "Robust numeric profile",
+    "file": "appendices/cheatsheets/04_app-cheat-robust-profile.py",
+    "source": "appendices/eda-cheatsheets.tex:169-181",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:app-cheat-grouped-summary",
+    "caption": "Grouped summary pattern",
+    "file": "appendices/cheatsheets/05_app-cheat-grouped-summary.py",
+    "source": "appendices/eda-cheatsheets.tex:191-203",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:app-cheat-correlation-code",
+    "caption": "Correlation screen with pair counts",
+    "file": "appendices/cheatsheets/06_app-cheat-correlation-code.py",
+    "source": "appendices/eda-cheatsheets.tex:238-253",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:app-cheat-time-code",
+    "caption": "Mark incomplete recent buckets",
+    "file": "appendices/cheatsheets/07_app-cheat-time-code.py",
+    "source": "appendices/eda-cheatsheets.tex:324-336",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:app-cheat-regex-profile",
+    "caption": "Small regex profile for text columns",
+    "file": "appendices/cheatsheets/08_app-cheat-regex-profile.py",
+    "source": "appendices/eda-cheatsheets.tex:366-378",
+    "chapter": "Appendix (eda-cheatsheets)"
+  },
+  {
+    "label": "lst:appC-rules",
+    "caption": "AGENTS.md template",
+    "file": "appendices/ai_prompts/01_appC-rules.md",
+    "source": "appendices/ai-prompts.tex:18-44",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-intake",
+    "caption": "Intake pass",
+    "file": "appendices/ai_prompts/02_appC-intake.md",
+    "source": "appendices/ai-prompts.tex:59-72",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-contract",
+    "caption": "Contract drafting",
+    "file": "appendices/ai_prompts/03_appC-contract.md",
+    "source": "appendices/ai-prompts.tex:74-92",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-cleaning",
+    "caption": "Cleaning scan that never treats",
+    "file": "appendices/ai_prompts/04_appC-cleaning.md",
+    "source": "appendices/ai-prompts.tex:101-118",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-relationships",
+    "caption": "Relationship screen without conclusions",
+    "file": "appendices/ai_prompts/05_appC-relationships.md",
+    "source": "appendices/ai-prompts.tex:128-144",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-uncertainty",
+    "caption": "Uncertainty quantification",
+    "file": "appendices/ai_prompts/06_appC-uncertainty.md",
+    "source": "appendices/ai-prompts.tex:146-163",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-leakage",
+    "caption": "Leakage audit",
+    "file": "appendices/ai_prompts/07_appC-leakage.md",
+    "source": "appendices/ai-prompts.tex:165-180",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-report",
+    "caption": "Findings document draft",
+    "file": "appendices/ai_prompts/08_appC-report.md",
+    "source": "appendices/ai-prompts.tex:190-204",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appC-audit",
+    "caption": "Auditing your own agent setup",
+    "file": "appendices/ai_prompts/09_appC-audit.txt",
+    "source": "appendices/ai-prompts.tex:206-219",
+    "chapter": "Appendix (ai-prompts)"
+  },
+  {
+    "label": "lst:appD-peek",
+    "caption": "Stratified peek: boundaries are where defects live",
+    "file": "appendices/python_recipes/01_appD-peek.py",
+    "source": "appendices/python-recipes.tex:16-25",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-grain",
+    "caption": "Grain test with violation classification",
+    "file": "appendices/python_recipes/02_appD-grain.py",
+    "source": "appendices/python-recipes.tex:30-43",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-profile",
+    "caption": "Column profile focused on decisions",
+    "file": "appendices/python_recipes/03_appD-profile.py",
+    "source": "appendices/python-recipes.tex:45-60",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-safemerge",
+    "caption": "Merge with an asserted cardinality",
+    "file": "appendices/python_recipes/04_appD-safemerge.py",
+    "source": "appendices/python-recipes.tex:66-75",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-safequery",
+    "caption": "Read-only query wrapper with a truncation guard",
+    "file": "appendices/python_recipes/05_appD-safequery.py",
+    "source": "appendices/python-recipes.tex:77-91",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-sentinels",
+    "caption": "Mask sentinels while preserving the original",
+    "file": "appendices/python_recipes/06_appD-sentinels.py",
+    "source": "appendices/python-recipes.tex:105-115",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-units",
+    "caption": "Detect a unit change from the distribution",
+    "file": "appendices/python_recipes/07_appD-units.py",
+    "source": "appendices/python-recipes.tex:117-128",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-tz",
+    "caption": "Localise wall-clock times, surfacing DST problems",
+    "file": "appendices/python_recipes/08_appD-tz.py",
+    "source": "appendices/python-recipes.tex:130-144",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-robust",
+    "caption": "Robust and classical summaries side by side",
+    "file": "appendices/python_recipes/09_appD-robust.py",
+    "source": "appendices/python-recipes.tex:153-165",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-ecdf",
+    "caption": "Empirical CDF",
+    "file": "appendices/python_recipes/10_appD-ecdf.py",
+    "source": "appendices/python-recipes.tex:170-175",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-bins",
+    "caption": "Bin widths by two rules",
+    "file": "appendices/python_recipes/11_appD-bins.py",
+    "source": "appendices/python-recipes.tex:177-184",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-bootstrap",
+    "caption": "Percentile bootstrap for any statistic",
+    "file": "appendices/python_recipes/12_appD-bootstrap.py",
+    "source": "appendices/python-recipes.tex:193-204",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-outliers",
+    "caption": "Robust outlier flags",
+    "file": "appendices/python_recipes/13_appD-outliers.py",
+    "source": "appendices/python-recipes.tex:209-217",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-simpson",
+    "caption": "Simpson check",
+    "file": "appendices/python_recipes/14_appD-simpson.py",
+    "source": "appendices/python-recipes.tex:226-240",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-asof",
+    "caption": "Point-in-time feature aggregation",
+    "file": "appendices/python_recipes/15_appD-asof.py",
+    "source": "appendices/python-recipes.tex:242-254",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-prov",
+    "caption": "Stamp every artefact with its four inputs",
+    "file": "appendices/python_recipes/16_appD-prov.py",
+    "source": "appendices/python-recipes.tex:266-280",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-permutation",
+    "caption": "Permutation test for a difference in any statistic",
+    "file": "appendices/python_recipes/17_appD-permutation.py",
+    "source": "appendices/python-recipes.tex:293-310",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-test-pair",
+    "caption": "Parametric test and its rank cousin, run together",
+    "file": "appendices/python_recipes/18_appD-test-pair.py",
+    "source": "appendices/python-recipes.tex:312-322",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-isoforest",
+    "caption": "Isolation Forest as a ranking, not a classifier",
+    "file": "appendices/python_recipes/19_appD-isoforest.py",
+    "source": "appendices/python-recipes.tex:334-347",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-dbscan",
+    "caption": "DBSCAN noise flags on robust-scaled features",
+    "file": "appendices/python_recipes/20_appD-dbscan.py",
+    "source": "appendices/python-recipes.tex:349-362",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-agg-grain",
+    "caption": "Aggregate and assert the output grain",
+    "file": "appendices/python_recipes/21_appD-agg-grain.py",
+    "source": "appendices/python-recipes.tex:373-387",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appD-crosstab",
+    "caption": "Crosstab that counts what others drop",
+    "file": "appendices/python_recipes/22_appD-crosstab.py",
+    "source": "appendices/python-recipes.tex:392-406",
+    "chapter": "Appendix (python-recipes)"
+  },
+  {
+    "label": "lst:appE-missingness-by-site",
+    "caption": "Null rate by site-month, screened against the median cell",
+    "file": "appendices/exercise_solutions/01_appE-missingness-by-site.py",
+    "source": "appendices/exercise-solutions.tex:27-49",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-memory-estimate",
+    "caption": "Predicted versus actual memory for readings",
+    "file": "appendices/exercise_solutions/02_appE-memory-estimate.py",
+    "source": "appendices/exercise-solutions.tex:70-91",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-safe-query",
+    "caption": "A query wrapper that raises on truncation",
+    "file": "appendices/exercise_solutions/03_appE-safe-query.py",
+    "source": "appendices/exercise-solutions.tex:110-130",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-completeness-lifecycle",
+    "caption": "Expected pen-days from the lifecycle, not the cross product",
+    "file": "appendices/exercise_solutions/04_appE-completeness-lifecycle.py",
+    "source": "appendices/exercise-solutions.tex:151-179",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-units-scan",
+    "caption": "Scanning weekly medians for an integer log step",
+    "file": "appendices/exercise_solutions/05_appE-units-scan.py",
+    "source": "appendices/exercise-solutions.tex:200-221",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-breakdown-price",
+    "caption": "Mean shift versus median shift under sentinel masking",
+    "file": "appendices/exercise_solutions/06_appE-breakdown-price.py",
+    "source": "appendices/exercise-solutions.tex:241-265",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-missingness-matrix",
+    "caption": "Missingness matrix by pen and day",
+    "file": "appendices/exercise_solutions/07_appE-missingness-matrix.py",
+    "source": "appendices/exercise-solutions.tex:286-310",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-simpson-check",
+    "caption": "Pooled slope against within-site slopes",
+    "file": "appendices/exercise_solutions/08_appE-simpson-check.py",
+    "source": "appendices/exercise-solutions.tex:331-355",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-two-intervals",
+    "caption": "Both intervals, computed side by side",
+    "file": "appendices/exercise_solutions/09_appE-two-intervals.py",
+    "source": "appendices/exercise-solutions.tex:376-394",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-completeness-curve",
+    "caption": "Arrival lag and the completeness curve",
+    "file": "appendices/exercise_solutions/10_appE-completeness-curve.py",
+    "source": "appendices/exercise-solutions.tex:417-443",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-block-bootstrap",
+    "caption": "Four intervals for one difference",
+    "file": "appendices/exercise_solutions/11_appE-block-bootstrap.py",
+    "source": "appendices/exercise-solutions.tex:465-497",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-two-grains",
+    "caption": "Six p-values, two grains",
+    "file": "appendices/exercise_solutions/12_appE-two-grains.py",
+    "source": "appendices/exercise-solutions.tex:517-531",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-target-encoding",
+    "caption": "Target encoding without and with self-contamination",
+    "file": "appendices/exercise_solutions/13_appE-target-encoding.py",
+    "source": "appendices/exercise-solutions.tex:552-578",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-split-gap",
+    "caption": "The same model under two splits",
+    "file": "appendices/exercise_solutions/14_appE-split-gap.py",
+    "source": "appendices/exercise-solutions.tex:595-615",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-sessionise",
+    "caption": "Session counts across four gap thresholds",
+    "file": "appendices/exercise_solutions/15_appE-sessionise.py",
+    "source": "appendices/exercise-solutions.tex:638-657",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-grain-duckdb",
+    "caption": "One grain check, two engines",
+    "file": "appendices/exercise_solutions/16_appE-grain-duckdb.py",
+    "source": "appendices/exercise-solutions.tex:679-703",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-ks-threshold",
+    "caption": "The noise floor and the signal, measured separately",
+    "file": "appendices/exercise_solutions/17_appE-ks-threshold.py",
+    "source": "appendices/exercise-solutions.tex:725-749",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-rules-audit",
+    "caption": "Counting unenforced facts in the rules file",
+    "file": "appendices/exercise_solutions/18_appE-rules-audit.py",
+    "source": "appendices/exercise-solutions.tex:770-798",
+    "chapter": "Appendix (exercise-solutions)"
+  },
+  {
+    "label": "lst:appE-units-decomposition",
+    "caption": "Decomposing the naive gap, one correction at a time",
+    "file": "appendices/exercise_solutions/19_appE-units-decomposition.py",
+    "source": "appendices/exercise-solutions.tex:819-846",
+    "chapter": "Appendix (exercise-solutions)"
   }
 ]

@@ -1,0 +1,3 @@
+Read contracts/readings.yaml and findings/. Summarise in <= 10 lines
+what is already established about this table, and list what the
+contract does NOT specify. Do not query the data yet.

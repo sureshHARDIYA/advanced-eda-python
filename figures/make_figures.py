@@ -22,7 +22,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from seaops.generate import generate, DEFECTS, SEED  # noqa: E402
 
-OUT = Path(__file__).resolve().parents[2] / "Pictures" / "generated"
+OUT = Path(__file__).resolve().parents[1] / "Pictures" / "generated"
 OUT.mkdir(parents=True, exist_ok=True)
 
 # A restrained palette that survives greyscale printing, per Chapter 7.
@@ -34,6 +34,8 @@ GREY = "#9aa5ad"
 
 plt.rcParams.update({
     "figure.dpi": 110,
+    "pdf.fonttype": 42,
+    "ps.fonttype": 42,
     "savefig.bbox": "tight",
     "font.size": 9,
     "axes.spines.top": False,
@@ -709,6 +711,101 @@ def fig_quantile_slopes(t):
 
 
 FIGURES += [fig_regression_variants, fig_residuals, fig_quantile_slopes]
+
+
+# ------------------------------------------- chapter 12 (hypothesis testing)
+def fig_permutation_null(t):
+    """Chapter 12: permutation null vs the observed median difference."""
+    rng = np.random.default_rng(SEED)
+    r = t["readings"].query("sensor == 'oxygen' and value > -999")
+    a = r[r["site_id"] == "NO-TR"]["value"].sample(2000, random_state=SEED).to_numpy()
+    b = r[r["site_id"] == "NO-FI"]["value"].sample(2000, random_state=SEED).to_numpy()
+    observed = np.median(b) - np.median(a)
+
+    pooled = np.concatenate([a, b])
+    n_a = len(a)
+    null = np.empty(5000)
+    for i in range(5000):
+        rng.shuffle(pooled)
+        null[i] = np.median(pooled[n_a:]) - np.median(pooled[:n_a])
+    p = float((np.abs(null) >= abs(observed)).mean())
+
+    fig, ax = plt.subplots(figsize=(6.4, 3.0))
+    ax.hist(null, bins=45, color=GREY, edgecolor="white", linewidth=0.3,
+            label="null: labels shuffled")
+    ax.axvline(0, color=INK, lw=1.0)
+    ax.axvline(observed, color=RED, lw=1.6)
+    ax.annotate(f"observed\n{observed:.3f} mg/L\n(p = {p:.4f})",
+                xy=(observed, ax.get_ylim()[1] * 0.62), xytext=(-8, 0),
+                textcoords="offset points", fontsize=8, color=RED,
+                ha="right")
+    ax.set_xlabel("median difference under shuffled site labels (mg/L)")
+    ax.set_ylabel("shuffles")
+    ax.set_title("The noise floor, manufactured from the data itself")
+    ax.legend(fontsize=8, loc="upper left")
+    save(fig, "ch12h-permutation-null")
+
+
+def fig_qq_normality(t):
+    """Chapter 12: QQ signatures -- near-normal, heavy tails, bimodal."""
+    rng = np.random.default_rng(SEED)
+    n = 800
+    samples = [
+        ("near-normal pen", rng.normal(8.6, 0.5, n)),
+        ("heavy-tailed pen", rng.standard_t(2.5, n) * 0.5 + 8.6),
+        ("bimodal pen", np.concatenate([rng.normal(7.9, 0.3, n // 2),
+                                        rng.normal(9.3, 0.3, n // 2)])),
+    ]
+    def norm_ppf(p):
+        # Beasley-Springer-Moro rational approximation: keeps the
+        # figures venv scipy-free. Accurate to ~1e-9, far beyond
+        # what a printed QQ-plot can show.
+        a = [-3.969683028665376e+01, 2.209460984245205e+02,
+             -2.759285104469687e+02, 1.383577518672690e+02,
+             -3.066479806614716e+01, 2.506628277459239e+00]
+        b = [-5.447609879822406e+01, 1.615858368580409e+02,
+             -1.556989798598866e+02, 6.680131188771972e+01,
+             -1.328068155288572e+01]
+        c = [-7.784894002430293e-03, -3.223964580411365e-01,
+             -2.400758277161838e+00, -2.549732539343734e+00,
+             4.374664141464968e+00, 2.938163982698783e+00]
+        d = [7.784695709041462e-03, 3.224671290700398e-01,
+             2.445134137142996e+00, 3.754408661907416e+00]
+        p = np.asarray(p, dtype=float)
+        out = np.empty_like(p)
+        lo, hi = p < 0.02425, p > 1 - 0.02425
+        mid = ~(lo | hi)
+        q = np.sqrt(-2 * np.log(p[lo]))
+        out[lo] = ((((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) /
+                   ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1))
+        q = np.sqrt(-2 * np.log(1 - p[hi]))
+        out[hi] = -((((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5]) /
+                    ((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1))
+        q = p[mid] - 0.5
+        r = q * q
+        out[mid] = ((((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q /
+                    (((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1))
+        return out
+
+    fig, axes = plt.subplots(1, 3, figsize=(6.4, 2.5), sharex=True)
+    probs = (np.arange(1, n + 1) - 0.5) / n
+    theo = norm_ppf(probs)
+    for ax, (label, x) in zip(axes, samples):
+        z = (np.sort(x) - x.mean()) / x.std()
+        lim = [-3.4, 3.4]
+        ax.plot(lim, lim, color=GREY, lw=1.0, ls=":")
+        ax.plot(theo, z, ".", ms=2.2,
+                color={"near-normal pen": TEAL,
+                       "heavy-tailed pen": RED,
+                       "bimodal pen": BLUE}[label])
+        ax.set_xlim(lim); ax.set_ylim(lim)
+        ax.set_title(label, fontsize=9)
+        ax.set_xlabel("normal quantile")
+    axes[0].set_ylabel("sample quantile (standardised)")
+    save(fig, "ch12h-qq-normality")
+
+
+FIGURES += [fig_permutation_null, fig_qq_normality]
 
 
 if __name__ == "__main__":

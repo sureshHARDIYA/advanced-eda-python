@@ -1,0 +1,10 @@
+reports/ch18/
+  00_manifest.json
+  01_contract_failures.parquet
+  02_profile_summary.parquet
+  03_cleaning_ledger.parquet
+  04_time_cutoffs.json
+  05_leakage_review.md
+  06_effect_estimates.parquet
+  07_ai_review.md
+  08_decision_log.md

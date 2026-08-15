@@ -1,7 +1,0 @@
-# Extracted from chapters/16/chapter16.tex:359-363
-# Label: lst:ch15-turn1
-# Caption: Turn 1: establish what is already known
-
-Read contracts/readings.yaml and findings/. Summarise in <= 10 lines
-what is already established about this table, and list what the
-contract does NOT specify. Do not query the data yet.
