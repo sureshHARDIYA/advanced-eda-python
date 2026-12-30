@@ -14,7 +14,7 @@
 # --- core: needed by every chapter ---------------------------------------
 pandas==3.0.5
 numpy==2.5.1
-pyarrow==25.0.1          # pandas 3.0 expects it; Parquet I/O throughout
+pyarrow==26.0.1          # pandas 3.0 expects it; Parquet I/O throughout
 
 # --- figures (Chapters 6-11) ---------------------------------------------
 matplotlib==3.11.1
